@@ -23,4 +23,4 @@ You'll need to review
 
 - [[Pre-course preparation]]
 - [[Course Programme]]
-- [Links and references of interest](resources)
+- [[Useful resources and links]]

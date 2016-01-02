@@ -1,4 +1,4 @@
-Thanks for helping us populate this wiki, but please do so responsibly. The wiki is editable by _anyone_ with a Github account. Before you change anything, here are a few tips about the structure of the wiki itself (largely borrowed from the [Numenta wiki]((https://github.com/numenta/nupic/wiki/Home).
+Thanks for helping us populate this wiki, but please do so responsibly. The wiki is editable by _anyone_ with a Github account. Before you change anything, here are a few tips about the structure of the wiki itself (largely borrowed from the [Numenta wiki](https://github.com/numenta/nupic/wiki/Home).
 
 ## Markdown
 
@@ -14,7 +14,7 @@ If you find a topic missing from the wiki, please feel free to create a new page
 
 ## Editing Existing Pages
 
-If you find a typo or grammatical error on *any page*, please fix it! If you are making considerable changes (especially deletions!), you might want to take your change suggestion to one of our [mailing lists](http://numenta.org/lists) first. Page history is kept forever, so if someone doesn't like your changes, it's easy for them to revert them. 
+If you find a typo or grammatical error on *any page*, please fix it! If you are making considerable changes (especially deletions!), you might want to disucss with us first (by [email](datascibc@steveharris.me), or via [twitter](https://twitter.com/datascibc). Page history is kept forever, so if someone doesn't like your changes, it's easy for them to revert them. 
 
 Don't get into an editing war with someone! If you find yourself going back and forth making incompatible changes with another wiki author, please contact them and discuss the issue offline before deciding how to proceed.
 

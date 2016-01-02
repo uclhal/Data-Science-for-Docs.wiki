@@ -21,7 +21,7 @@ There are two methods: creating and editing the page online (the easiest), and c
     - if your comfortable at the command line then just type `git clone https://github.com/datascibc/datasci4docs.wiki.git` at the command line (after navigating to an appropriate folder)
     - otherwise just install the [Github Desktop app](https://desktop.github.com) (available for Mac and Windows); log in to your account; then go back to your browser and the wiki page and  click the [**Clone in Desktop**](github-mac://openRepo/https://github.com/datascibc/datasci4docs.wiki) button
 2. Create a new file in the folder (directory) `datasci4docs.wiki` using a text editor --- both Notepad (Windows) and or TextEdit (Mac OSX) are free apps included with the operating system, or download [Atom](https://atom.io) (also free, and from GitHub).
-    - name the file in a memorable way as this will also become the text that you use if you wish to [link](https://github.com/gollum/gollum/wiki#link-tag) your page elsewhere in the wiki.[^1]
+    - name the file in a memorable way as this will also become the text that you use if you wish to [link](https://github.com/gollum/gollum/wiki#link-tag) your page elsewhere in the wiki.[1](#fn1)
     - use the `.md` (for markdown) as the file extension
 
     For example,
@@ -34,7 +34,7 @@ There are two methods: creating and editing the page online (the easiest), and c
 
 # Basic syntax
 
-There are just two bits of 'plain text' writing to master in order to create your wiki page: markdown and the gollum[^2] wiki syntax. Both of just ways of writing beautiful and useful documents in a very simple, readable style, but without the need for any fancy applications. 
+There are just two bits of 'plain text' writing to master in order to create your wiki page: markdown and the gollum[2][#fn2] wiki syntax. Both of just ways of writing beautiful and useful documents in a very simple, readable style, but without the need for any fancy applications. 
 
 ## Markdown
 
@@ -50,6 +50,9 @@ There's a teeny bit of magic here. The wiki takes any text inside the double squ
 
 You can do perform the work yourself, but then you need to use the standard markdown link syntax which puts the link text inside square brackets (i.e. `[click here]`) and then the filename follows in parentheses `(my-test-page.md)`. Together this would be typed as `[click here](my-test-page.md)` and appear to the reader as [click here](my-test-page.md).
 
+***
 
-[^1]: File names can only contain alpha-numeric charactacters and hyphens. No other punctuation is permitted so beware apostophes and periods etc. Filenames are not case sensitive.
-[^2]: Their name not mine!
+###### fn1:
+File names can only contain alpha-numeric charactacters and hyphens. No other punctuation is permitted so beware apostophes and periods etc. Filenames are not case sensitive.
+###### fn2:
+Their name not mine!

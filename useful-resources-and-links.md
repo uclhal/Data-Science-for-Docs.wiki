@@ -2,17 +2,17 @@
 
 ## General unsorted links
 
-https://www.coursera.org/course/rprog
-https://www.codecademy.com/learn/learn-git
-http://andrewgelman.com/2015/10/02/syllabus-for-my-course-on-communicating-data-and-statistics/
-http://www.walkingrandomly.com/?p=5877
-https://www.coursera.org/learn/biostatistics
-http://www.niaa.org.uk/
-http://software-carpentry.org/
-http://apawlik.github.io/2014-11-27-elixiruk-manchester/
-http://www.datacarpentry.org/
-https://github.com/donnemartin/data-science-ipython-notebooks
-https://www.datacamp.com/courses/data-table-data-manipulation-r-tutorial
+- https://www.coursera.org/course/rprog
+- https://www.codecademy.com/learn/learn-git
+- http://andrewgelman.com/2015/10/02/syllabus-for-my-course-on-communicating-data-and-statistics/
+- http://www.walkingrandomly.com/?p=5877
+- https://www.coursera.org/learn/biostatistics
+- http://www.niaa.org.uk/
+- http://software-carpentry.org/
+- http://apawlik.github.io/2014-11-27-elixiruk-manchester/
+- http://www.datacarpentry.org/
+- https://github.com/donnemartin/data-science-ipython-notebooks
+- https://www.datacamp.com/courses/data-table-data-manipulation-r-tutorial
 
 ## Papers of interest
 
