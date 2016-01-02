@@ -1,6 +1,5 @@
 # A list of links and resources
 
-
 ## General unsorted links
 
 https://www.coursera.org/course/rprog
@@ -13,6 +12,7 @@ http://software-carpentry.org/
 http://apawlik.github.io/2014-11-27-elixiruk-manchester/
 http://www.datacarpentry.org/
 https://github.com/donnemartin/data-science-ipython-notebooks
+https://www.datacamp.com/courses/data-table-data-manipulation-r-tutorial
 
 ## Papers of interest
 
