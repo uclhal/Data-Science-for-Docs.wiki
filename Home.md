@@ -23,5 +23,6 @@ Possible advanced sessions
 You'll need to review
 
 - [Pre-course preparation](pre-course-preparation)
+- [[Pre-course preparation]]
 - [draft course programme](course-programme)
 - [Links and references of interest](resources)
