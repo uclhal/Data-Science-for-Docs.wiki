@@ -1,4 +1,6 @@
-Welcome to the datasci4docs wiki! We are going to set-up and run a 'data carpentry' style course for clinicians with a specific focus on critical care. Some of the sessions will be developed, presented, tested, and modified at the regular _datascibc_ weekly meetings.
+Welcome to the datasci4docs wiki! 
+
+We are going to set-up and run a 'data carpentry' style course for clinicians with a specific focus on critical care. Some of the sessions will be developed, presented, tested, and modified at the regular _datascibc_ weekly meetings.
 
 To attract a good audience and make sure the course is worthwhile for all then
 
