@@ -34,18 +34,18 @@ Try typing `2+2`
 
 There are 4 things to explain in the little code snippet above.
 
-1. The command prompt `>` (or greater than sign to you and me) is simply R prompting you to enter some text
+1. The command prompt "`>`" (or greater than sign to you and me) is simply R prompting you to enter some text
 2. The expression `2+2` is the sum that we asked R to perform.
-3. We'll come back to the `[1]` on the next line in a second.
+3. We'll come back to the `[1]` at the beginning of the next line in a moment.
 4. R prints the answer `4`
 
 The number in square brackets is actually R 'numbering' your answer for you. There's only one answer so it is 'numbered' `1`.[^3]
 
-Re-assuring as it is that R knows that `2+2=4`, you were probably hoping for a little more. Typing directly into R is great, we want to teach you _reproducible_ research. The scientific method requires that we document our work, but we can't reproduce your typing unless we record it somewhere. 
+Re-assuring as it is that R knows that `2+2=4`, you were probably hoping for a little more. Typing directly into R is a start, but we want to teach you _reproducible_ research. The scientific method requires that we document our work, but we can't reproduce your typing unless we record it somewhere. 
 
 ### **Source**
 
-The solution is to create a file, write your commmands in that file, and then tell R to work through the commands in that file. Switch to the pane labelled source, and again type `2-2`. When you get to the end of the line, hit <command-enter> (on Windows <control-enter>). This sends the last line you wrote from the 'source' document, to the console. You should now see that R can add and substract.
+The solution is to create a file, write your commmands in that file, and then tell R to work through the commands in that file. Switch to the pane labelled source, and this time type `2-2`. When you get to the end of the line, hit <command-enter> (on Windows <control-enter>). This sends the last line you wrote from the 'source' document, to the console. You should now see that R can add and substract.
 
     > 2+2
     [1] 4
@@ -62,7 +62,7 @@ Now save the file you have written as `labbook_YYMMDD.R` (replace YYMMDD with to
 
 ### Comments
 
-We're good to go! Well almost. There is one other crucial skill you need, and that is 'commenting' or annotating your scripts. Writing `2+2` is fine for R, but you need to remind yourself and others of _why_ you are doing things. 
+We're good to go! Well almost. There is another crucial but trivial skill you need, and that is 'commenting' or annotating your scripts. Writing `2+2` is fine for R, but you need to remind yourself and others of _why_ you are doing things. 
 
 If you saw these two lines of code, it would be surprising if you knew what R was doing.
 
@@ -97,7 +97,7 @@ That was (surprise, surprise) the square root function. It has a name (`sqrt`), 
 
 Functions such as `mean()` will return the mean of a set of numbers. Don't try this yet because you'll be annoyed that simply typing `mean(1,2,3,4,5,6)` doesn't work. 
 
-R has a bunch of functions that are its core (known as _base R_) that allow you to do maths, stats, load, manipulate, and save data, and make many graphs. In addition, there is a wide community of academics, and enthusiasts who contribute functions. These are typically wrapped together in something called a _package_. When you want to use these additional functions, you just tell R to load the package into its memory by typing `library(package_name_here)`. For example, _ggplot2_ is a package of great plotting and graphing functions, so you would type `library(ggplot2)` to make these functions available. 
+R has a bunch of functions that are its core (known as _base R_) that allow you to do maths, stats, load, manipulate, and save data, and make graphs. In addition, there is a wide community of academics and enthusiasts who contribute functions. These are typically wrapped together in something called a _package_. When you want to use these additional functions, you just tell R to load the package into its memory by typing `library(package_name_here)`. For example, _ggplot2_ is a package of great plotting and graphing functions, so you would type `library(ggplot2)` to make these functions available. 
 
 - [x] library and packages a bundles of pre-written functions
 
@@ -126,7 +126,7 @@ The formal term for each column is a vector. To create a column (or vector) of d
 
     height <- c(190,183,182,175)
 
-This simply tells R that these 4 numbers are the same 'type of thing', and that the order we have provided is important too. The funny backwards arrow `<-` tells R to give these 4 numbers a name. If we type that name, we will see that R has 'remembered' these numbers.
+This simply tells R that these 4 numbers are the same 'type of thing', and that the order we have provided is important too. The funny backwards arrow "`<-`" (typed as a greater than sign, followed by a hyphen) tells R to give these 4 numbers a name. If we type that name, we will see that R has 'remembered' these numbers.
 
     > height <- c(190,183,182,175)
     > height
@@ -137,12 +137,12 @@ If you think of this vector as a column, then you shouldn't be surprised to lear
     > height[2]
     [1] 183
 
-Now if we were to create 'columns' of initials, and weights we could the bind the columns together into our table.
+Now if we were to create 'columns' of initials, and weights we could bind the columns together into our table.
 
     weight <- c(88,80,110,95)
     initials <- c("dj", "hs", "gj", "sm")
 
-Note R needs a way of distinguishing names of things (e.g. `height`) from bits of data that could be names so we must put quotes around the the items in the initials column. If you forget and typed `c(dj, hs, gj, sm)` then R would go off looking for things named `dj`, `hs`, etc. which is not what we want.
+Note R needs a way of distinguishing names of things (e.g. `height`) from bits of data (here a list of initials). It is possible that `dj` (the first set of initials) is the 'name' for something. We don't mean that so we put quotes around the the items in the initials column to indicate that these are _strings_ not _names_. If you forget, and type `c(dj, hs, gj, sm)` then R would go off looking for things named `dj`, `hs`, etc. which is not what we want.
 
 To bind these data together we use the `data.frame` function, and assign a name `ddata`[^4] so that we can access these data again.
 
@@ -163,7 +163,6 @@ And typing `ddata[1,2]` will print the contents of the cell in row 1 and column 
     [1] 190
 
 #### Putting this all together
-
 
 Do you remember my saying not to be surprised that typing `mean(1,2,3,4,5,6)` didn't work. Now I can explain why. The `mean()` function takes a vector of numbers as an argument. So you can either make the vector (aka column) on the fly using the `c()` function _inside_ the `mean()` function:
 
