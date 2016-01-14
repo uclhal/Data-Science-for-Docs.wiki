@@ -17,17 +17,9 @@ To attract a good audience and make sure the course is worthwhile for all then
 - statistics (perhaps done by following the format of 'Statistics done wrong' by Alex Reinhart)
 - R markdown and programmers notebooks / reproducible research
 
-## Possible advanced sessions
+## Course practicalities
 
-- SQL
-- Git
-- command line intro
-
-## Future ideas
-
-- A datascibc 'hackathon'
-
-***
+Please contribute to this document [here](course-practicalities)
 
 You'll need to review
 
