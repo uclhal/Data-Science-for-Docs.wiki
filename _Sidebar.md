@@ -1,5 +1,8 @@
 * [[Home]]
     - [[Wiki - quick start]]
+    - [[Course practicalities]]
+    - [[Course theme]]
+    - [[Course programme]]
     - [[Useful resources and links]]
 
 * * *
