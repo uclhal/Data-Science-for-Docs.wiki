@@ -185,14 +185,104 @@ If you do try _without_ first bunching your numbers together into a single argum
 
 Here is the script. To save typing, you can just copy and paste this into your own file. I have used lots of comments to explain what each line does, but there is also a more detailed explanation of each part of the script below.
 
-#### Get some data
+### Step 1: Clear your work space
 
-## Write your R script
+~~~
+#  ========================
+#  = Clear your workspace =
+#  ========================
 
-ddata <- curl_fetch_memory("http:/url_to_your_data_here")
-The data we need is stored on the web at http:/url_to_your_data_here.
-The function 'curl_fetch_memory' will load data from a website. We tell curl_fetch_memory which website we want by 'passing' it the information as an 'argument'.
+# This ugly little line clears your workspace. Just copy and paste if
+# needed but bewarned in that it will *delete everything*.
+rm(list=ls(all=TRUE))
 
+~~~
+
+
+### Step 2: Load your data
+
+~~~
+
+#  =================
+#  = Load the data =
+#  =================
+
+# The data we need is stored on the web at ...
+# https://raw.githubusercontent.com/datascibc/course/master/hrate_rrate200.csv 
+
+# read.csv() is a function that will accept a file name or a URL and
+# load 'Comma Separated Value' data
+
+ddata <- read.csv("https://raw.githubusercontent.com/datascibc/course/master/hrate_rrate200.csv")
+
+~~~
+
+### Step 3: Inspect your data
+
+~~~
+
+#  ====================
+#  = Inspect the data =
+#  ====================
+
+# Don't trust anyone! Always inspect everything you work with.
+
+head(ddata)
+
+# The function head() shows you the first 6 rows of data (by default).
+# If you want to see more then you pass the number of rows you want as
+# a second argument (here 10 rows)
+
+head(ddata, 10)
+
+# You should be able to guess what the next line does
+
+tail(ddata, 12)
+
+# So it looks as if we have about 200 rows of data (note the numbering on the left in the console), and that there are just two variables hrate (for heart rate) and rrate (for respiratory rate)
+
+# A quick way of summarising the 'structure' of an data object like this is ...
+
+str(ddata)
+
+# This should report that you have a ...
+#   'data.frame':   200 obs. of  2 variables:
+# And then it shows you the names of the columns, their type (here
+# 'int' means integer data), and a quick look at the first items in
+# each column
+#   hrate: int  62 130 100 90 80 111 102 56 73 98 ...
+#   rrate: int  16 40 26 15 30 20 17 18 16 36 ...
+
+
+~~~
+
+### Step 4: Make your graph
+
+~~~
+
+#  ================
+#  = Make a graph =
+#  ================
+
+# The very best way to inspect *all* your data is to look at it
+
+# First load a library of plotting functions (with thanks to Hadley Wickham who wrote them)
+
+library(ggplot2)
+
+# Now we plot using the qplot() function
+# We tell qplot that
+# - we want the y variable to be hrate
+# - we want the x variable to be rrate
+# - and that the data where these x and y variables will be found is called ddata
+
+qplot(y=hrate, x=rrate, data=ddata)
+
+~~~
+
+Hopefully, it should look something like this ![](media/r-for-newbies-plot.png)
+
+Now that wasn't difficult was it?
 
 ***
 
