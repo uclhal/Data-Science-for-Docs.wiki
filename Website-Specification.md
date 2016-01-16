@@ -1,6 +1,6 @@
 *All comments/additions/alternative ideas welcome - please add them below.*
 
-Perhaps we should stick with a simple brochure website +/- a blog at this stage? Ideally we could use third-party services for any web app-type functionality (e.g. [Meetup](http://www.meetup.com/) and thus not get distracted by having to maintain a complex codebase.
+Perhaps we should stick with a simple brochure website +/- a blog at this stage? Ideally we could use third-party services (e.g. [Meetup](http://www.meetup.com/)) for any web app-type functionality and thus not get distracted by having to maintain a complex codebase.
 
 # Pages
 
