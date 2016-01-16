@@ -17,6 +17,7 @@ Most important thing is framimg content in terms of users' stories. We may have 
 
 Also should have:
 
+- Who we are and what we do
 - Links to our Twitter, Slack, email...
 - Anything else?
 
