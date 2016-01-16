@@ -1,4 +1,4 @@
-Please add notes on how we might map the course to existing curricula
+* Please add notes on how we might map the course to existing curricula
 
 - FRCA
 - FICM
@@ -20,7 +20,7 @@ the results to improve patient care
 ### 6.1 Lifelong learning
 - Maintains personal development e-portfolio by recording learning needs and personal
 reflection including career development and planning / Recognises personal learning needs, addresses these proactively and sets SMART goals
--- Provides evidence to demonstrate continuing personal and professional development via
+ - Provides evidence to demonstrate continuing personal and professional development via
 e-portfolio and supporting documentation.
 
 ### 6.2 Evidence, guidelines, care protocols and research 
