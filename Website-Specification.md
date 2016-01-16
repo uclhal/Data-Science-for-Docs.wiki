@@ -37,6 +37,6 @@ Hopefully Jekyll will work for now? We can host the site on GitHub that way, and
 In the spirit of data science, it would be cool to test which bits of the site are working as intended - are we funneling users towards signing up for our courses effectively or are they disengaging at a certain point? etc. etc. It's easy (and free for low-traffic sites) to do this with e.g. [Heap Analytics](https://heapanalytics.com).
 
 ## Aesthetics/UX
-- [This theme}(http://nandomoreira.me/dotX/) is nice and clean?
+- [This theme](http://nandomoreira.me/dotX/) is nice and clean?
 - A custom domain might be nice? This still [works with GitHub hosting](https://help.github.com/articles/setting-up-a-custom-domain-with-github-pages/).
  - datascibc.com is £7.43/year on [Namecheap](https://www.namecheap.com). I know we are not technically a breakfast club but it keeps the branding consistent with Twitter, etc!
