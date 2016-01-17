@@ -1,5 +1,4 @@
 Objectives for the day
-Course theme: produce one compelling infographic by the end of the day 
 
 - Why important intro / show them some outcomes (e.g. plot.ly)
 - Start with the raw data
