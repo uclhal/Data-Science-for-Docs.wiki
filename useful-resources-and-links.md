@@ -2,6 +2,7 @@
 
 ## General unsorted links
 
+- http://tutorials.iq.harvard.edu/ (Harvard R and Python workshops)
 - https://www.coursera.org/course/rprog
 - https://www.codecademy.com/learn/learn-git
 - http://andrewgelman.com/2015/10/02/syllabus-for-my-course-on-communicating-data-and-statistics/
