@@ -6,3 +6,5 @@ Please add ideas and comments below. The emphasis should be on ensuring that par
 - replicating a paper
 - some form of data visualisation
 - pick something controversial
+- produce one compelling infographic by the end of the day 
+
