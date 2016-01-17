@@ -7,4 +7,5 @@ Please add ideas and comments below. The emphasis should be on ensuring that par
 - some form of data visualisation
 - pick something controversial
 - produce one compelling infographic by the end of the day 
+- [new] not being intimidated by programming, data, etc. Getting familiar with the common tools and knowing where to look when you get stuck.
 
