@@ -7,6 +7,7 @@ Too much for a single day, so it might be an idea to think about how to structur
 - How to import CSV with R or Python and create simple descriptive plots
 - Jupyter Notebook or similar for reproducibility
 - Github. What is it? How to download a repo. How to edit a file using the web tools.
+- What to do when you get stuck (StackExchange!)
 
 For follow up sessions:
 - Git + Github
