@@ -26,6 +26,7 @@
 - HIC data (UCLH specific)
 - (SPOT)light data
 - MIMIC data
+- HSCIC indicator portal (https://indicators.ic.nhs.uk/webview/): a large number of openly published NHS outcomes data
 
 ### Data that might be used but will need specific permissions
 
