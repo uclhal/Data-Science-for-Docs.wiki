@@ -19,6 +19,7 @@ Also should have:
 
 - Who we are and what we do
 - Links to our Twitter, Slack, email...
+- Sign up form for our MailChimp mailing list
 - Anything else?
 
 ## About
