@@ -289,6 +289,9 @@ Now that wasn't difficult was it?
 ***
 
 [^1]: This assumes you don't run into problems downloading and installing R and R studio which _shouldn't_ be a problem there are [computers that like to say 'no'](https://youtu.be/0n_Ty_72Qds).
+
 [^2]: I recommend this naming scheme because it's not a bad idea to start each day's work in a clean 'labbook' so that you record your progress. Good stuff can then be extracted from the labbook, named more specifically, and saved with other related files in a specific project folder.
+
 [^3]: I could have just said that R always works with vectors, and that the numbering simply refers to the position in the vector. This probably wouldn't have confused someone who reads the footnotes, but it might have confused others. If you want try typing `1:100` at in the console at the command prompt. This is shorthand for 1,2,3 ... 98,99,100 (i.e. all the numbers from 1 to 100). R prints this, and to help you read the output prints where it is up to (as a number in square brackets) everytime it starts a new line.
+
 [^4]: `ddata` is not a typo. Naming things is famously hard, and good names like 'data' are often used by the R programming language itself. I have the habit therefore of doubling the first letter of things that I create to help me remind me when something is 'mine'. For example, R has a function `table()`, but I might name _my_ table `ttable`. Easy!
