@@ -2,6 +2,7 @@
 
 ## General unsorted links
 
+- http://tutorials.iq.harvard.edu/ (Harvard R and Python workshops)
 - https://www.coursera.org/course/rprog
 - https://www.codecademy.com/learn/learn-git
 - http://andrewgelman.com/2015/10/02/syllabus-for-my-course-on-communicating-data-and-statistics/
@@ -25,6 +26,7 @@
 - HIC data (UCLH specific)
 - (SPOT)light data
 - MIMIC data
+- HSCIC indicator portal (https://indicators.ic.nhs.uk/webview/): a large number of openly published NHS outcomes data
 
 ### Data that might be used but will need specific permissions
 

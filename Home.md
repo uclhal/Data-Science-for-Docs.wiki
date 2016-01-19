@@ -6,6 +6,8 @@ To attract a good audience and make sure the course is worthwhile for all then
 
 - it will map to specific parts of the RCOA and FICM curriculum
 - we will make available a variety of data sets for all (but encourage people to bring their own data and make it available for sharing and hosting) -  we could provide the environment for this (?via figshare or similar).
+- it will have a clear [theme](course-theme)
+
 
 ## Possible 'introductory' sessions
 
@@ -15,17 +17,9 @@ To attract a good audience and make sure the course is worthwhile for all then
 - statistics (perhaps done by following the format of 'Statistics done wrong' by Alex Reinhart)
 - R markdown and programmers notebooks / reproducible research
 
-## Possible advanced sessions
+## Course practicalities
 
-- SQL
-- Git
-- command line intro
-
-## Future ideas
-
-- A datascibc 'hackathon'
-
-***
+Please contribute to this document [here](course-practicalities)
 
 You'll need to review
 
