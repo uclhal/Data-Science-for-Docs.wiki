@@ -19,9 +19,9 @@ Here's what we're going to cover
 
 ## Start RStudio and have a look around
 
-- [ ] TODO(2016-01-03): insert screen shot of vanilla install of RStudio here
+![](media/r-studio-windows-vanilla.jpeg)
 
-The screen should be divided in quadrants or panes. The two most important are labelled _Source_, and _Console_. 
+The screen should be divided in quadrants or panes. The two most important are labelled _Source_ (top left), and _Console_ (bottom left). 
 
 ### Console
 
@@ -56,9 +56,11 @@ Now save the file you have written as `labbook_YYMMDD.R` (replace YYMMDD with to
 
 ## Three keys to understanding R
 
-- [X] comments
-- [x] functions
-- [x] data frames
+This is an opinionated list, and others might suggest other elements, but I think this is a reasonable place to start.
+
+1. Comments: Notes to your future self (and others) to explain your decisions
+2. Functions: The 'verbs' of R. Functions _do_ things
+3. Data frames: The Excel sheet of R
 
 ### Comments
 
