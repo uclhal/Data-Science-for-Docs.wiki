@@ -1,5 +1,11 @@
 # A list of links and resources
 
+## Start here
+
+A very opinionated, but short list of things that you should read.
+
+- [Learn markdown](http://commonmark.org) in [60 seconds](http://commonmark.org/help/)
+
 ## General unsorted links
 
 - http://tutorials.iq.harvard.edu/ (Harvard R and Python workshops)
@@ -32,3 +38,9 @@
 
 - PERTicus data at UCLH
 - Obstetrics data
+
+## R packages
+
+- https://github.com/qinwf/awesome-R
+- https://github.com/ropensci/testdat
+- http://www.onthelambda.com/wp-content/uploads/2015/01/assertr.html
