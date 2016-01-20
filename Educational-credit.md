@@ -8,7 +8,10 @@
 
 ------------------
 ## FRCA
+These are primarily taken from the 2010 CCT in Anaesthesia curriculum Annex G (http://www.rcoa.ac.uk/CCT/AnnexG).
 
+###Annex G: Teaching & Training, Academic & Research (inc audit) & Management for Anaes, CC & PM
+ 
 **AR_IK_05** Describes and explains the methodology and processes of clinical research, including but not exclusively: -Ethical and approval considerations raised by research; -The importance of study design in clinical research; -The importance of statistical analyses
 
 **AR_IK_08** Demonstrates a knowledge of research principles
