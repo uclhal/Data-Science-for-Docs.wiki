@@ -10,20 +10,36 @@
 ## FRCA
 
 **AR_IK_05** Describes and explains the methodology and processes of clinical research, including but not exclusively: -Ethical and approval considerations raised by research; -The importance of study design in clinical research; -The importance of statistical analyses
+
 **AR_IK_08** Demonstrates a knowledge of research principles
+
 **AR_IK_09** Explains how to test, refine and verify hypotheses
+
 **AR_IK_10** Explains how reasoning leads to hypothesis within the context of clinical likelihood
-**AR_IK_11** Understands the difference between population-based assessment and unit-based studies and is able to evaluate outcomes for epidemiological work
+
+**AR_IK_11** Understands the difference between population-based assessment and unit-based studies and is able to 
+evaluate outcomes for epidemiological work
+
 **AR_IS_02** Describe the working uses of national and local databases used for audit such as specialty data collection systems, cancer registries, and for reporting and learning from clinical incidents and near misses in the UK
+
 **AR_HK_01** Understands their role in supporting quality through participating in and promoting audit of clinical outcomes
+
 **AR_HK_05** Knows about the National Institute for Academic Anaesthesia
+
 **AR_HS_04** Uses statistical methods to analyse data and estimate probabilities 
+
 **AR_HS_12** Encourages discussion amongst colleagues on evidence-based practice
+
 **AR_HS_16** Outlines the principles of formulating a research question and designing a project
+
 **AR_HS_19** Demonstrates ability to analyse research data using advanced statistical software e.g. SPSS
+
 **AR_AK_07** Knows how to produce a poster summarising a project for presentation
+
 **AR_AK_08** Understands material specifically related to their ‘project’
+
 **AR_AS_05** Shows willingness to encourage and take part in research
+
 **AR_AS_09** Acquires skills relating to their project
 
 ## Foundation Programme
