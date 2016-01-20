@@ -1,1 +1,8 @@
 Please add ideas from courses you love
+
+## References
+
+Also see more complete list of [[useful resources and links]]
+
+- https://www.datacamp.com/courses/free-introduction-to-r
+- http://tutorials.iq.harvard.edu/
