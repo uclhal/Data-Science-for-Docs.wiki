@@ -7,6 +7,25 @@
 - Critical care nursing
 
 ------------------
+## ACCS
+
+These are relevant skills taken from 2012 ACCS Curriculum which applies to all 3 stems (Acute Medicine, Emergency Medicine, Anaesthetics) --> http://www.rcoa.ac.uk/system/files/TRG-CU-ACCS2012.pdf
+
+- Design, implement and complete audit cycles
+- Contribute to local and national audit projects as appropriate (e.g. NCEPOD, SASM)
+- Support audit by junior medical trainees and within the multi-disciplinary team
+￼- Appraise retrieved evidence to address a clinical question
+￼- Apply conclusions from critical appraisal into clinical care
+- Identify the limitations of research
+￼- Contribute to the construction, review and updating of local (and national) guidelines of good practice using the principles of evidence based medicine
+- Develop critical appraisal skills and apply these when reading literature
+- Demonstrate the ability to write a scientific paper
+￼- Demonstrate good verbal and written presentations skills
+- Understand the difference between population-based assessment and unit-based studies and be able to evaluate outcomes for epidemiological work
+
+
+
+------------------
 ## FRCA
 These are primarily taken from the 2010 CCT in Anaesthesia curriculum Annex G (http://www.rcoa.ac.uk/CCT/AnnexG).
 
