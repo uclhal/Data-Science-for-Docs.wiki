@@ -1,4 +1,5 @@
 Possible lecture titles
 
-[[Intro]]
-[[R for newbies]]
+* [[Intro lecture]]
+* [[R for newbies]]
+* [[R gotcha's]]
