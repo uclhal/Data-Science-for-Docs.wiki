@@ -17,6 +17,7 @@ For follow up sessions:
 ## Programme outline
 - Software installation (limit reliance on web as much as possible)
 - Why important intro / show them some outcomes (e.g. plot.ly)
+    - Perhaps in a format similar to the youtube link I posted on push.com?
 - Start with the raw data
     - principles of data entry (in Excel)
 - Tidy it
