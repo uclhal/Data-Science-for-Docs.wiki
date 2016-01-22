@@ -11,6 +11,7 @@ To attract a good audience and make sure the course is worthwhile for all then
 
 ## Possible 'introductory' sessions
 
+- introduction to data science, why it's important, explosion in data in ITU, good visualisations that we've made in the past. Get people hyped up about this course. Maybe half an hour or so max?
 - excel sheets done right
 - tidying data in R
 - inspecting and simple data visualisation
