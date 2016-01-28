@@ -7,3 +7,4 @@ Also see more complete list of [[useful resources and links]]
 - https://www.datacamp.com/courses/free-introduction-to-r
 - http://tutorials.iq.harvard.edu/
 - http://curleylab.psych.columbia.edu/rvideos.html
+- http://swirlstats.com/
