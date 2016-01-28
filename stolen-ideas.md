@@ -8,3 +8,4 @@ Also see more complete list of [[useful resources and links]]
 - http://tutorials.iq.harvard.edu/
 - http://curleylab.psych.columbia.edu/rvideos.html
 - http://swirlstats.com/
+- https://www.youtube.com/watch?v=R6d-AbkhBQ8
