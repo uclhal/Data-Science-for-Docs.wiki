@@ -85,5 +85,51 @@ e-portfolio and supporting documentation.
 of clinical skills over the previous year
 
 
+## FICM
 
+### Specific stuff from [Special Skills Training](http://www.ficm.ac.uk/sites/default/files/CCT%20in%20ICM%20Part%20V%20-%20Special%20Skills%20Training%20%28Aug2015%20v2.1%29.pdf)
+
+#### Academic Training section of the document includes the following competencies
+
+> Use statistical software in an appropriate manner, to analyse data
+
+> Biomedical statistics and study design:
+> • Types of study (experimental, observational, randomised, non-
+> randomised)
+> • Defining a study question
+> • Determination of sample size (including power analyses) and
+> randomisation methods (random, stratified, systematic, multistage
+> cluster)
+> • Types of data (qualitative (nominal, ordinal, ranked), quantitative
+> (continuous, discrete)
+> • Sources of bias
+> • Summarising and presenting data (measures of location and spread;
+> pictorial representation of data)
+> • Describing bivariate data (contingency tables, scatter plots,
+> measures of association, regression analysis)
+> • Confidence intervals
+> • Hypothesis testing (null hypothesis, p values, one and two sided
+> tests, Type I and Type II errors)
+> • Non-parametric methods and their appropriate use
+
+#### Quality Improvement in Healthcare Section
+
+> Creates an operational definition
+> Creates forms for data collection
+> Designs a test of change
+> Constructs appropriate diagrams to organise information
+> Applies various analyses to organise information
+> Applies advanced methods to understand variance
+
+
+### Generic stuff from section 12.15
+
+See [syllabus](http://www.ficm.ac.uk/sites/default/files/CCT%20in%20ICM%20Part%20III%20-%20Syllabus%20%28Aug2015%20v2.1%29.pdf)
+
+* Use of information technology to optimize patient care and life-long learning
+* Identification and critical appraisal of literature; integration of findings into local clinical practice
+* Principles of appraisal of evidence: levels of evidence; interventions; diagnostic tests; prognosis; integrative literature (meta-analyses, practice guidelines, decision and economic analyses)
+* Principles of applied research and epidemiology necessary to evaluate new guidelines / forms of therapy
+* Principles of medical research: research questions; protocol design; power analysis, data collection, data analysis and interpretation of results; manuscript preparation and publication rules.
+* Ethical principles involved in conducting research (including subject protection, consent, confidentiality and competing interests) and national ethical approval processes
  
