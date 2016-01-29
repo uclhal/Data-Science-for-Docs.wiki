@@ -29,6 +29,7 @@ A very opinionated, but short list of things that you should read.
 
 ### General data
 
+- [Awesome public datasets](https://github.com/caesar0301/awesome-public-datasets)
 - HIC data (UCLH specific)
 - (SPOT)light data
 - MIMIC data
