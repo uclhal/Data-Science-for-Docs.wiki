@@ -6,6 +6,10 @@ A very opinionated, but short list of things that you should read.
 
 - [Learn markdown](http://commonmark.org) in [60 seconds](http://commonmark.org/help/)
 
+## Recommended
+
+- Check out [[Jupyter notebookes for R]]
+
 ## General unsorted links
 
 - http://tutorials.iq.harvard.edu/ (Harvard R and Python workshops)
