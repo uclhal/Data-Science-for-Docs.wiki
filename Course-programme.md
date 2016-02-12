@@ -30,3 +30,5 @@ For follow up sessions:
     - interactive graphs (plot.ly)
 - Sharing and reproducible work (intro to github)
 - What next (outline access to future sessions)
+
+- [ ] hello
