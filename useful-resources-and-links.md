@@ -8,7 +8,7 @@ A very opinionated, but short list of things that you should read.
 
 ## Recommended
 
-- Check out [[Jupyter notebookes for R]]
+- Check out [[Jupyter notebooks for R]]
 
 ## General unsorted links
 
