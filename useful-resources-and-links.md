@@ -12,6 +12,7 @@ A very opinionated, but short list of things that you should read.
 
 ## General unsorted links
 
+- http://vita.had.co.nz/papers/tidy-data.pdf Nice overview of "Tidy Data"
 - http://tutorials.iq.harvard.edu/ (Harvard R and Python workshops)
 - https://www.coursera.org/course/rprog
 - https://www.codecademy.com/learn/learn-git
