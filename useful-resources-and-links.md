@@ -9,6 +9,7 @@ A very opinionated, but short list of things that you should read.
 ## Recommended
 
 - Check out [[Jupyter notebooks for R]]
+- Tidying data in R: https://ramnathv.github.io/pycon2014-r/explore/summarize.html
 
 ## General unsorted links
 
