@@ -7,6 +7,8 @@
 * [[Lectures]]
    - [[Intro lecture]]
    - [[R for newbies]]
+   - [[Excel Hell]]
+   - [[]]
  
 
 * * *
