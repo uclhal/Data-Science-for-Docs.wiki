@@ -1,4 +1,28 @@
-Basic principles
+## Start here
+
+### Computers are stupid (and colour blind)
+
+- do not store information by highlighting the cells, rows, or columns in colours
+- ditto for comments
+- keep a 'readme' sheet for notes to yourself
+    - you might want to list each variable here with an explanatory note
+- row 1 is for column names (do not add extra rows to explain your column headings or categorise them)
+- every other row is for a unique entity (a patient, a day, an observation, a ward, a hospital, a bed)
+- each column is for a characteristics of that entity e.g.
+    - a patient will have age, a gender, a systolic blood pressure etc
+    - a hospital will have a name, a postcode, a number of beds etc
+- column names will be used in your code so they need to follow certain rules
+    - white space is not allowed (`maxHeight` is OK, `max Height` is not) because when you write code the computer will assume new words are new names
+    - use names that will make sense to you when you read it in your work (`x` is quick to write but could mean anything, `maxHeight` is pretty obvious)
+    - concatenating words can make them impossible to read 
+      - `lowestheartrateweek1` is an 'eyefull'; 
+      - try `lowest_heart_rate_week1` (uses an underscore, aka snake case)
+      - or `lowestHeartRateWeek1` (capitalise the first letter of words, aka camel case)
+
+
+
+
+## Basic principles
 
 - define your unit of analysis (the row)
 - define characteristics of that unit (the column)
