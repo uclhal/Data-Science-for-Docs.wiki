@@ -8,7 +8,8 @@
    - [[Intro lecture]]
    - [[R for newbies]]
    - [[Excel Hell]]
-   - [[]]
+   - [[Tidying data in R]]
+   - [[Data viz]]
  
 
 * * *
