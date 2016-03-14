@@ -26,6 +26,7 @@ A very opinionated, but short list of things that you should read.
 - http://www.datacarpentry.org/
 - https://github.com/donnemartin/data-science-ipython-notebooks
 - https://www.datacamp.com/courses/data-table-data-manipulation-r-tutorial
+- https://www.youtube.com/user/theLearnR?sub_confirmation=1
 
 ## Papers of interest
 
