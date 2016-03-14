@@ -1,4 +1,4 @@
--see https://ramnathv.github.io/pycon2014-r/explore/README.html
+https://ramnathv.github.io/pycon2014-r/explore/README.html
 
 I'm going to use the above link to focus a 20 minute tutorial on 3 common mistakes:
 
