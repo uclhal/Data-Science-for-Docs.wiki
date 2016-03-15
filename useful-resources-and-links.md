@@ -34,6 +34,7 @@ Alternatives to ours!
 - http://apawlik.github.io/2014-11-27-elixiruk-manchester/
 - https://github.com/donnemartin/data-science-ipython-notebooks
 - https://www.datacamp.com/courses/data-table-data-manipulation-r-tutorial
+- http://www.statmethods.net/about/books.html
 
 ## Papers of interest
 
