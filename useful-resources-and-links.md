@@ -11,6 +11,15 @@ A very opinionated, but short list of things that you should read.
 - Check out [[Jupyter notebooks for R]]
 - Tidying data in R: https://ramnathv.github.io/pycon2014-r/explore/summarize.html
 
+## Alternative basic R courses
+
+Alternatives to ours!
+
+- http://eriqande.github.io/rep-res-web/syllabus.html
+- https://www.youtube.com/user/theLearnR?sub_confirmation=1
+- http://www.datacarpentry.org/
+- http://walkingrandomly.com/?p=5981
+
 ## General unsorted links
 
 - http://vita.had.co.nz/papers/tidy-data.pdf Nice overview of "Tidy Data"
@@ -23,10 +32,8 @@ A very opinionated, but short list of things that you should read.
 - http://www.niaa.org.uk/
 - http://software-carpentry.org/
 - http://apawlik.github.io/2014-11-27-elixiruk-manchester/
-- http://www.datacarpentry.org/
 - https://github.com/donnemartin/data-science-ipython-notebooks
 - https://www.datacamp.com/courses/data-table-data-manipulation-r-tutorial
-- https://www.youtube.com/user/theLearnR?sub_confirmation=1
 
 ## Papers of interest
 
