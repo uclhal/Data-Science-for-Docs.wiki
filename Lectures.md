@@ -12,18 +12,15 @@ Possible lecture titles
 May 19 for 4 weeks
 
  
-May 19
-Intro lecture
-R for newbies
-
-May 26
-Excel Hell - Ed
-Getting data into R - Steve
-
-June 2
-Reproducible science - Danny
-Tidying data in R - Ahmed
-
-June 9
-Stats - Sundiya
-Data viz - Finn
+* May 19
+    * Intro lecture
+    * R for newbies
+* May 26
+    * Excel Hell - Ed
+    * Getting data into R - Steve
+* June 2
+    * Reproducible science - Danny
+    * Tidying data in R - Ahmed
+* June 9
+    * Stats - Sundiya
+    * Data viz - Finn
