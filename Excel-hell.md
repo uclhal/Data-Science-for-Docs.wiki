@@ -1,5 +1,8 @@
 ## Start here
 
+- strong starting message about patient identifiable
+- recommend using google sheets for multiple collaborations
+
 ### Computers are stupid (and colour blind)
 
 - do not store information by highlighting the cells, rows, or columns in colours
