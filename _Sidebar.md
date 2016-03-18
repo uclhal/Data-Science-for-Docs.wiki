@@ -8,8 +8,9 @@
    - [[Intro lecture]]
    - [[R for newbies]]
    - [[Excel Hell]]
-   - [[Tidying data in R]]
+   - [[Getting data into R]]
    - [[Reproducible science]]
+   - [[Tidying data in R]]
    - [[Data viz]]
  
 
