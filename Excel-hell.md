@@ -20,6 +20,21 @@
       - or `lowestHeartRateWeek1` (capitalise the first letter of words, aka camel case)
 
 
+## Others
+
+- one table per validation
+- data validation in excel
+- especially when creating factors 
+- case sensitivity
+- don't merge cells
+- don't mix letters and numbers (beware adding units to numbers)
+- be clear about missing values and zeroes
+  -  blank is missing
+- multiple entries in one cell
+- dates and times in excel and conversion
+  - recommendation for separate columns for each component 
+  - need part of the data tidying lecture to include handling dates and times following this recommendatino 
+
 
 
 ## Basic principles
