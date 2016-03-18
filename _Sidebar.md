@@ -11,6 +11,7 @@
    - [[Getting data into R]]
    - [[Reproducible science]]
    - [[Tidying data in R]]
+   - [[Stats]]
    - [[Data viz]]
  
 
