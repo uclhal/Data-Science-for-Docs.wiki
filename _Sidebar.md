@@ -9,6 +9,7 @@
    - [[R for newbies]]
    - [[Excel Hell]]
    - [[Tidying data in R]]
+   - [[Reproducible science]]
    - [[Data viz]]
  
 
