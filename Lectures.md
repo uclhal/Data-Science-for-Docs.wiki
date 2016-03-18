@@ -1,9 +1,10 @@
 Possible lecture titles
 
-* [[Intro lecture]]
-* [[R for newbies]]
-* [[Excel hell]]
-* [[Getting data into R]]
-* [[Reproducible science]]
-* [[Data viz]]
-* [[R gotcha's]]
+- [[Intro lecture]]
+- [[R for newbies]]
+- [[Excel Hell]]
+- [[Getting data into R]]
+- [[Reproducible science]]
+- [[Tidying data in R]]
+- [[Data viz]]
+ 
