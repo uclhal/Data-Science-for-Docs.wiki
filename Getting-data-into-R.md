@@ -7,6 +7,12 @@ We will need to teach people to install the `googlesheets` library for importing
 - Import from Google Sheets
 - Import from .csv and/or .xls
 
+### V basic cleaning on the way in
+
+- to lower
+- ??data types
+
+
 ### Testing the data is what was expected
 
 - `head()`, `tail()`
