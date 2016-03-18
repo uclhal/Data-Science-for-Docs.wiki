@@ -1,4 +1,16 @@
+# Tidying data in R
+
 https://ramnathv.github.io/pycon2014-r/explore/README.html
+
+## Beginners
+
+Types of data:
+- Numeric
+- Integers
+- Strings
+- Date/Time objects
+
+## Improvers
 
 I'm going to use the above link to focus a 20 minute tutorial on 3 common mistakes:
 
@@ -9,3 +21,14 @@ I'm going to use the above link to focus a 20 minute tutorial on 3 common mistak
 There are 2 other instances of untidy data, but I won't delve too much into it.
 
 I've already written a little powerpoint presentation that I have presented to the SHOs regarding tidy data so it'll be an extension of that.
+
+
+
+## Column headers are values, not variable names
+
+- Example with Income and Religion table
+- 
+
+## Multiple variables are stored in one column
+
+## Variables are stored in both rows and columns
