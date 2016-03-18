@@ -1,5 +1,18 @@
 # Tidying data in R
 
+## Getting the data in
+
+We will need to teach people to install the `googlesheets` library for importing data from Google Sheets.
+
+- Import from Google Sheets
+- Import from .csv and/or .xls
+
+### Testing the data is what was expected
+
+- `head()`, `tail()`
+- `stem()`
+- `summary()`
+
 https://ramnathv.github.io/pycon2014-r/explore/README.html
 
 ## Beginners
