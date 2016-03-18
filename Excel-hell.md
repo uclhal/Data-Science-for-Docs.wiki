@@ -38,7 +38,11 @@
   - recommendation for separate columns for each component 
   - need part of the data tidying lecture to include handling dates and times following this recommendatino 
 
+## Data out from excel
 
+Option
+1. google sheet
+2. text file (csv or tab): highlight issues with commas
 
 ## Basic principles
 
@@ -61,5 +65,6 @@ Need some examples of badly done data with specific lessons
 - ragged wide data not long: before/after BP in a row is OK, but day 1-3 BP for one patient, and day 1-7 BP for the next isn't
 
 Simple test
+
 
 -can you save it to github as a CSV file and still make sense?
