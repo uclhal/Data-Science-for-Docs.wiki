@@ -10,6 +10,7 @@ A very opinionated, but short list of things that you should read.
 
 - Check out [[Jupyter notebooks for R]]
 - Tidying data in R: https://ramnathv.github.io/pycon2014-r/explore/summarize.html
+- http://www.ucl.ac.uk/isd/services/research-it/training
 
 ## Alternative basic R courses
 
