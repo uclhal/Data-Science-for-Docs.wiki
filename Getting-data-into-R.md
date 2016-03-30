@@ -6,12 +6,12 @@ We can import Comma Separated Values (CSV) files into R very easily. These files
 
 Once a sheet has been exported, it can be imported into R:
 
-     data <- read.csv(LOCATION_OF_FILE, header=TRUE)
+     df <- read.csv(LOCATION_OF_FILE, header=TRUE)
 
 
 This will create a variable called data in the global namespace with your sheet. Columns can then be referenced by:
 
-     data$column_name
+     df$column_name
  
 
 ## Using Google Sheets
@@ -40,11 +40,11 @@ Where YOUR_TITLE is the name of the sheet as shown in the gs_ls command. gs_titl
 
 To get access to the worksheet:
 
-    data <- gs_read(ss = sheet, ws = NAME_OF_WORKSHEET)
+    df <- gs_read(ss = sheet, ws = NAME_OF_WORKSHEET)
 
 data variable now contains a dataframe much like importing from CSV. You can access columns by:
 
-    data$column_name
+    df$column_name
 
 ### Looking at Data
 Using R-studio, click on Environment, then click on 'data' (as the variable name). This will open up a new window that displays the data if everything has gone smoothly on either methods.
@@ -53,12 +53,12 @@ Using R-studio, click on Environment, then click on 'data' (as the variable name
 
 The see the top rows of your sheet:
 
-    head(data)
+    head(df)
 
 Similarly, the last rows:
 
-    tail(data)
+    tail(df)
 
 To get a summary of each column (min, max, averages...etc), type:
 
-    summary(data)
+    summary(df)
