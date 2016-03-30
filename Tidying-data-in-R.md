@@ -65,6 +65,6 @@ By limiting the number of misspellings in our column, we reduce the chance of in
 
 This can be use _on the fly_ when creating models that use categorical data, such as Analysis of Variance (ANOVA) models.
 
-Common tools
-- Introduce the `dplyr`library
-- stackoverflow.com
+### Common tools
+- `dplyr` and `tidyr` libraries
+- www.stackoverflow.com
