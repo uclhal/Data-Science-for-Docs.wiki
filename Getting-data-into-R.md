@@ -17,12 +17,34 @@ This will create a variable called data in the global namespace with your sheet.
 ## Using Google Sheets
 
 We will need to teach people to install the `googlesheets` library for importing data from Google Sheets.
-     
+    
+    install.packages("dplyr")
     install.packages("googlesheets")
 
 Once the package has been installed, load it into your R script:
 
-    library('googlesheets')
+    library("dplyr"
+    library("googlesheets")
+
+Now list all the sheets available (local and ones shared to your account as shown https://docs.google.com/spreadsheets/) using
+
+    gs_ls()
+
+On the first run, it will ask you to authorise the package 'googlespreadsheet' to view your account by copying a link from the console and pasting it into a browser. Once you have authorised it, you will receive a code from your browser which you can then paste into the console. A list of all your sheets will then be printed in the console.
+
+To access the sheet:
+
+    sheet <- gs_title(YOUR_TITLE)
+
+Where YOUR_TITLE is the name of the sheet as shown in the gs_ls command. gs_title will authorise the use of that sheet.
+
+To get access to the worksheet:
+
+    data <- sheet %>% gs_read(ws = NAME_OF_WORKSHEET)
+
+data variable now contains a dataframe much like importing from CSV. You can access columns by:
+
+    data$column_name
 
 ### V basic cleaning on the way in
 
