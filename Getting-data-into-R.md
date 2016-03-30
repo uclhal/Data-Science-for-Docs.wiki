@@ -16,14 +16,14 @@ This will create a variable called data in the global namespace with your sheet.
 
 ## Using Google Sheets
 
-We will need to teach people to install the `googlesheets` library for importing data from Google Sheets.
+Using Google Sheets is a slightly more advanced way of getting data into R but it is more powerful. It allows the creation of seamless data analytics. Using Google Forms, one can input the data into a pre-validated form that then gets automatically inserted into a sheet that then gets pulled in automatically into R next time you run your script.
+
+We will need to install the `googlesheets` library to import data from Google Sheets.
     
-    install.packages("dplyr")
     install.packages("googlesheets")
 
 Once the package has been installed, load it into your R script:
 
-    library("dplyr"
     library("googlesheets")
 
 Now list all the sheets available (local and ones shared to your account as shown https://docs.google.com/spreadsheets/) using
@@ -40,53 +40,25 @@ Where YOUR_TITLE is the name of the sheet as shown in the gs_ls command. gs_titl
 
 To get access to the worksheet:
 
-    data <- sheet %>% gs_read(ws = NAME_OF_WORKSHEET)
+    data <- gs_read(ss = sheet, ws = NAME_OF_WORKSHEET)
 
 data variable now contains a dataframe much like importing from CSV. You can access columns by:
 
     data$column_name
 
-### V basic cleaning on the way in
+### Looking at Data
+Using R-studio, click on Environment, then click on 'data' (as the variable name). This will open up a new window that displays the data if everything has gone smoothly on either methods.
 
-- to lower
-- ??data types
+### Simple Testing
 
+The see the top rows of your sheet:
 
-### Testing the data is what was expected
+    head(data)
 
-- `head()`, `tail()`
-- `stem()`
-- `summary()`
+Similarly, the last rows:
 
-https://ramnathv.github.io/pycon2014-r/explore/README.html
+    tail(data)
 
-## Beginners
+To get a summary of each column (min, max, averages...etc), type:
 
-Types of data:
-- Numeric
-- Integers
-- Strings
-- Date/Time objects
-
-## Improvers
-
-I'm going to use the above link to focus a 20 minute tutorial on 3 common mistakes:
-
-1. Column headers are values, not variable names
-2. Multiple variables are stored in one column
-3. Variables are stored in both rows and columns
-
-There are 2 other instances of untidy data, but I won't delve too much into it.
-
-I've already written a little powerpoint presentation that I have presented to the SHOs regarding tidy data so it'll be an extension of that.
-
-
-
-## Column headers are values, not variable names
-
-- Example with Income and Religion table
-- 
-
-## Multiple variables are stored in one column
-
-## Variables are stored in both rows and columns
+   summary(data)
