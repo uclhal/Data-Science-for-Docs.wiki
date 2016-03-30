@@ -9,14 +9,14 @@ Examples:
 ### Dates
 Merging columns into a single data field is very easy to do in R. Optionally, I prefer to put that variable back into the imported data frame:
 
-   data$date_full <- paste(data$day, data$month, data$year, sep="/")
+    df$date_full <- paste(df$day, df$month, df$year, sep="/")
 
 This will create a new column in the data frame called `data_full`. It will contain the day, month and year separated by a /.
 Notice that this is just a String of character as yet, there is no object/concept of a date yet. If you try and subtract 3 days from that column, the result is strange akin to trying to subtract 3 from "Ahmed".
 
 To convert the column to a formatted, conceptualised date, use:
 
-    data$date_full <- as.Date(data$date_full, format="%d/%m/%Y)
+    df$date_full <- as.Date(df$date_full, format="%d/%m/%Y)
 
 It is now possible to manipulate the the `date_full` column as expected.
 
@@ -24,8 +24,8 @@ It is now possible to manipulate the the `date_full` column as expected.
 
 Time in R requires to be converted to a full DateTime object; there is no concept of time along without a date hence some extra steps are needed
 
-    start_time_stamp <- with(data, ISOdatetime(date_year, date_month, date_day, start_hour, start_minute, "00"))
-    data$start_time <- strftime(data$start_time_stamp, format="%H:%M:%S")
+    start_time_stamp <- with(df, ISOdatetime(date_year, date_month, date_day, start_hour, start_minute, "00"))
+    df$start_time <- strftime(df$start_time_stamp, format="%H:%M:%S")
 
 The above statement is rather long but let's simplify it step by step:
 
@@ -49,7 +49,7 @@ If your data already has BP data stored as one column, we can fix that by first 
 
 then:
 
-    separate(data = data, col = BP, into = c("Systolic", "Diastolic"), sep = "\\/")
+    separate(data = df, col = BP, into = c("Systolic", "Diastolic"), sep = "\\/")
 
 note the sep variable, it is a "regular expression" and as our data is using a / we need to escape it by using the escape character `\\`
 
@@ -57,11 +57,11 @@ note the sep variable, it is a "regular expression" and as our data is using a /
 
 Often columns in our data has categorical data (e.g. blood group (A, B, AB, O)). Sometimes these can cause problems as computers are very literal, Ab is different from ab which is different from aB. Hence it is useful to have data-validation in your sheets. Alternatively, we can use a function in R to make data lowercase:
 
-    lower(data$categorical)
+    lower(df$categorical)
 
 By limiting the number of misspellings in our column, we reduce the chance of introducing errors further down in our analysis. To make factors out of our categorical data:
 
-    factor(data$categorical)
+    factor(df$categorical)
 
 This can be use _on the fly_ when creating models that use categorical data, such as Analysis of Variance (ANOVA) models.
 
