@@ -61,4 +61,4 @@ Similarly, the last rows:
 
 To get a summary of each column (min, max, averages...etc), type:
 
-   summary(data)
+    summary(data)
