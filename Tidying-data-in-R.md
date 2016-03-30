@@ -53,17 +53,17 @@ then:
 
 note the sep variable, it is a "regular expression" and as our data is using a / we need to escape it by using the escape character `\\`
 
+## Cleaning Ordinal data
 
+Often columns in our data has categorical data (e.g. blood group (A, B, AB, O)). Sometimes these can cause problems as computers are very literal, Ab is different from ab which is different from aB. Hence it is useful to have data-validation in your sheets. Alternatively, we can use a function in R to make data lowercase:
 
-Examples of data types which can be problematic
-- BP not split into Systolic and Diastolic
-- Date/Time objects
+    lower(data$categorical)
 
-Rescue measures
-- Getting numbers out of strings
-- Separating one column into many (more than 2 numbers separated by a delimiter, e.g. `/`)
-- Making factors/groups
-- Make all the uppercase/lowercase variables consistent `tolower()`
+By limiting the number of misspellings in our column, we reduce the chance of introducing errors further down in our analysis. To make factors out of our categorical data:
+
+    factor(data$categorical)
+
+This can be use _on the fly_ when creating models that use categorical data, such as Analysis of Variance (ANOVA) models.
 
 Common tools
 - Introduce the `dplyr`library
