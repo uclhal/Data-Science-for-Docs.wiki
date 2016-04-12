@@ -1,8 +1,8 @@
-This is [Edward Tufte](http://www.edwardtufte.com/tufte/): professor emeritus at Yale University, statistician and all-round godfather of data visualisation.
+This is [Edward Tufte](http://www.edwardtufte.com/tufte/), professor emeritus at Yale University, statistician and all-round godfather of data visualisation.
 
 ![](https://github.com/datascibc/course/blob/master/images/tufte.jpg)
 
-We'll highlight some important dos and don'ts using a series of quotes from his classic *The Visual Display of Quantitative Information*, but hear his thoughts on our overall objective to start things off:
+We'll highlight some important dos and don'ts using a series of quotes from his classic *The Visual Display of Quantitative Information*, but here are his thoughts on our overall objective to start things off:
 
 > "Excellence in statistical graphics consists of **complex ideas communicated with clarity, precision, and efficiency**"
 
