@@ -16,9 +16,9 @@ Tufte encourages us to produce visualisations which *offer a narrative quality, 
 
 ...and here is the same story, told graphically by [Charles Minard](https://www.wikiwand.com/en/Charles_Joseph_Minard).
 
-![The beige line represents the march on Moscow, the black line the retreat, with the width of the lines proportional to the number of remaining men. Key dates and winter temperatures are also shown.](https://github.com/datascibc/course/blob/master/images/minard.png)
+![](https://github.com/datascibc/course/blob/master/images/minard.png)
 
-
+The beige line represents the march on Moscow, the black line the retreat, with the width of the lines proportional to the number of remaining men. Key dates and winter temperatures are also shown.
 
 
 
