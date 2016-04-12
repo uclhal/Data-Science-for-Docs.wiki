@@ -70,15 +70,15 @@ TODO: Insert image of finished chart communicating something meaningful about th
 
 --------
 
-![](https://github.com/datascibc/course/blob/master/images/plotly.png)
+We can make plots just using 'base' R (i.e. without using any extra libraries), but it's easier to make prettier, more-complex plots using the [ggplot2](http://ggplot2.org/) package. If you haven't installed ggplot2 already, let's do it now:
 
-<pre><code class="r">install.packages("plotly")
-library(plotly)
-</code></pre>
+    install.packages("ggplot2")
 
---------
+As with any R package, we now need to load it before we can start using it, like so:
 
-TODO: Intro to plotly
+    library(ggplot2)
+
+Note that, unlike when using *install.packages*, you don't need to use quotation marks around the package name when using *library*.
 
 --------
 
