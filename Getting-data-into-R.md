@@ -24,7 +24,7 @@ We will need to install the `googlesheets` library to import data from Google Sh
 
 Once the package has been installed, load it into your R script:
 
-    library("googlesheets")
+    library(googlesheets)
 
 Now list all the sheets available (local and ones shared to your account as shown https://docs.google.com/spreadsheets/) using
 
