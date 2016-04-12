@@ -1,6 +1,36 @@
+This is [Edward Tufte](http://www.edwardtufte.com/tufte/): professor emeritus at Yale University, statistician and all-round godfather of data visualisation.
+
 ![](https://github.com/datascibc/course/blob/master/images/tufte.jpg)
 
+We'll highlight some important dos and don'ts using a series of quotes from his classic *The Visual Display of Quantitative Information*, but let's get an idea of our overall objective to start things off.
+
 > "Excellence in statistical graphics consists of **complex ideas communicated with clarity, precision, and efficiency**"
+
+Part of the complexity
+
+> "Make large datasets coherent"
+
+And here's a fantastic example from the [Wall Street Journal](http://graphics.wsj.com/infectious-diseases-and-vaccines/), which meets that objective.
+
+![Each square shows number of cases per 100,000 people.](https://github.com/datascibc/course/blob/master/images/measles.png)
+
+
+
+> "Offer a narrative quality, a story to tell about the data"
+
+![](https://github.com/datascibc/course/blob/master/images/minard.png)
+
+
+
+
+
+
+
+
+
+
+
+
 
 --------
 
@@ -14,9 +44,7 @@
 
 --------
 
-> "Make large datasets coherent"
 
-![](https://github.com/datascibc/course/blob/master/images/measles.png)
 
 --------
 
@@ -26,9 +54,7 @@
 
 --------
 
-> "Offer a narrative quality, a story to tell about the data"
 
-![](https://github.com/datascibc/course/blob/master/images/minard.png)
 
 --------
 
@@ -84,7 +110,6 @@ Note that, unlike when using *install.packages*, you don't need to use quotation
 
 # References
 
-- [Edward Tufte - The Visual Display of Quantitative Information](http://www.edwardtufte.com/tufte/)
 - [CS109 - Exploratory Data Analysis](https://github.com/cs109/2015/blob/master/Lectures/03-EDA.pdf)
 - [WTF Visualizations](http://viz.wtf/)
 - [Battling Infectious Diseases in the 20th Century: The Impact of Vaccines](http://graphics.wsj.com/infectious-diseases-and-vaccines/)
