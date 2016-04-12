@@ -1,1 +1,0 @@
-[See Finn's Presentation](http://finncatling.com/viz-lecture/small_images.html)
