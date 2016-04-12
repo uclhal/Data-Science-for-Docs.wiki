@@ -2,15 +2,19 @@ This is [Edward Tufte](http://www.edwardtufte.com/tufte/): professor emeritus at
 
 ![](https://github.com/datascibc/course/blob/master/images/tufte.jpg)
 
-We'll highlight some important dos and don'ts using a series of quotes from his classic *The Visual Display of Quantitative Information*, but let's get an idea of our overall objective to start things off.
+We'll highlight some important dos and don'ts using a series of quotes from his classic *The Visual Display of Quantitative Information*, but hear his thoughts on our overall objective to start things off:
 
 > "Excellence in statistical graphics consists of **complex ideas communicated with clarity, precision, and efficiency**"
 
-Part of the complexity
 
-> "Make large datasets coherent"
 
-And here's a fantastic example from the [Wall Street Journal](http://graphics.wsj.com/infectious-diseases-and-vaccines/), which meets that objective.
+
+
+
+
+
+
+As data storage gets ever-less expensive and sensors (ranging from sats probes to web analytics) become ever-more ubiquitous, we need to get good at *making large datasets coherent*. Here's a fantastic example from the [Wall Street Journal](http://graphics.wsj.com/infectious-diseases-and-vaccines/), which does just that.
 
 ![Each square shows number of cases per 100,000 people.](https://github.com/datascibc/course/blob/master/images/measles.png)
 
