@@ -36,58 +36,49 @@ There are several problems here, most of which stem from the author's choice of 
 - Overlapping the prisms by different amounts per shape makes the amount of each colour in the figure a (even) poorer guide to the quantities represented
 - To find out which company each prism represents, our eyes have to jump back and forth from the prisms, to the key, and back again.
 
-A better choice of design, avoiding all the above problems, would have been e.g. a clustered column chart. Here's a demonstration of how to declutter a column chart (sorry, this one isn't clustered).
+A better choice of design, avoiding all the above problems, would have been e.g. a clustered column chart. This would need only two colours of column (for the communication systems score and the driver assistance systems score) which is simple enough to hold in your head without having to constantly refer back to the key.
+
+Here's a demonstration of how to declutter a column chart (sorry, this one isn't clustered).
 
 ![](https://github.com/datascibc/course/blob/master/images/better_plots.gif)
 
 
-## Scaling Up
+## Don't mislead
 
-As data storage gets ever-less expensive and sensors (ranging from sats probes to web analytics) become ever-more ubiquitous, we need to get good at *making large datasets coherent*. Here's a fantastic example from the [Wall Street Journal](http://graphics.wsj.com/infectious-diseases-and-vaccines/), which does just that.
-
-![](https://github.com/datascibc/course/blob/master/images/measles.png)
-
-Each square shows number of cases per 100,000 people.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
---------
-
-> "Avoid distorting what the data have to say"
+We should try and produce visualisations which *avoid distorting what the data have to say*. Here's a particularly unsubtle of data distortion courtesy of Fox News.
 
 ![](https://github.com/datascibc/course/blob/master/images/deceptive_scaling_1.jpg)
 
---------
+And another, from a company trying to sell you antivirus software.
 
 ![](https://github.com/datascibc/course/blob/master/images/deceptive_scaling_2.jpg)
 
---------
+The problem here is obvious: we intuitively expect the relative areas of the columns in the Fox News chart, and the relative areas of the submerged/non-submerged bits in the weird antivirus iceberg metaphor, to correspond to the relative sizes of the figures represented. They don't. One lesson to take from this is that you shouldn't use 'shortened scales' on column charts.
 
 
+## Scaling Up
 
---------
+As data storage gets ever-less expensive and sensors (ranging from sats probes to web analytics) become ever-more ubiquitous, we need to get good at *making large datasets coherent*. Here's a fantastic heatmap from the [Wall Street Journal](http://graphics.wsj.com/infectious-diseases-and-vaccines/), which does just that.
 
-> "Encourage the eye to compare different pieces of data"
+![](https://github.com/datascibc/course/blob/master/images/measles.png)
 
-![](https://github.com/datascibc/course/blob/master/images/crosshatch_disaster.png)
-
---------
-
+Each square shows number of cases per 100,000 people. A large part of the impact of this visualisation lies in its careful choice of palette, which brings me on to...
 
 
---------
+## Rational use of Colour
+
+Colour theory is a huge topic, and I won't attempt to cover it here. Here are some useful links instead:
+
+- [Practical Rules for Using Color in Charts](http://www.perceptualedge.com/articles/visual_business_intelligence/rules_for_using_color.pdf)
+- [Choosing colours for data visualisation](https://www.perceptualedge.com/articles/b-eye/choosing_colors.pdf)
+- [Subtleties of Colour, a blog series](http://earthobservatory.nasa.gov/blogs/elegantfigures/2013/08/05/subtleties-of-color-part-1-of-6/)
+- Some pretty-and-practical examples of
+    - [Qualitative colour palettes](https://stanford.edu/~mwaskom/software/seaborn/tutorial/color_palettes.html#qualitative-color-palettes), for distinguishing categorical data
+    - [Sequential colour palates](https://stanford.edu/~mwaskom/software/seaborn/tutorial/color_palettes.html#sequential-color-palettes), for ordinal data where we want to emphasise the relatively high values
+    - [Diverging colour palates](https://stanford.edu/~mwaskom/software/seaborn/tutorial/color_palettes.html#diverging-color-palettes), for ordinal data where we want to emphasise both the very high and very low values, and where the midpoint between these is well-defined (like in the measles visualisation above)
+- [Choosing colour palettes in R](http://www.r-bloggers.com/choosing-colour-palettes-part-i-introduction/)
+
+
 
 > "Display an **accessible** complexity of detail"
 
@@ -130,5 +121,4 @@ Note that, unlike when using *install.packages*, you don't need to use quotation
 # References
 
 - [CS109 - Exploratory Data Analysis](https://github.com/cs109/2015/blob/master/Lectures/03-EDA.pdf)
-- [Battling Infectious Diseases in the 20th Century: The Impact of Vaccines](http://graphics.wsj.com/infectious-diseases-and-vaccines/)
 - [Extreme Presentations - Chart Suggestions](http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf)
