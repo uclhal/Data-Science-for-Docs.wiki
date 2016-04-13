@@ -103,3 +103,7 @@ Be more prescriptive in our use of 1 and 0 as bools
 Summary characteristics
 Take care of writing formulas when exporting to CSV
 Don't start your data analysis early - i.e. no totals etc.
+Construct course feedback excel sheet - handover to Ahmed
+Index / Key
+Many examples of "rows" as entities. Relational data
+?TidyR
