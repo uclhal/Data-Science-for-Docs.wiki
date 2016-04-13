@@ -68,3 +68,8 @@ This can be use _on the fly_ when creating models that use categorical data, suc
 ### Common tools
 - `dplyr` and `tidyr` libraries
 - www.stackoverflow.com
+
+## Issues
+- Readr package
+- BP easier as a concept to grasp comapred to dates/time
+- Perhaps focus on converting datatypes into numbers (e.g. if someone coded '80kg' instead of '80' will result in a string of characters...how to clean that)
