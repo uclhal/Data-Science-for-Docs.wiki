@@ -97,3 +97,8 @@ concatenating words can make them impossible to read
 lowestheartrateweek1 is an ‘eyeful’;
 try lowest_heart_rate_week1 (uses an underscore, aka snake case)
 or lowestHeartRateWeek1 (capitalise the first letter of words, aka camel case)
+
+## Issues
+Be more prescriptive in our use of 1 and 0 as bools
+Summary characteristics
+Take care of writing formulas when exporting to CSV
