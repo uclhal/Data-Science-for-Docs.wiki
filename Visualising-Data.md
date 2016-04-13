@@ -32,7 +32,7 @@ Tufte says we should aim to maximise the *data:ink ratio* in our visualisations,
 
 There are several problems here, most of which stem from the author's choice of translucent, rainbow-coloured triangular prisms as the best way to represent his/her data:
 
-- A triangular prism is a 3-dimensional shape, used here to represent 1-dimensional data. So, which of the prism's attributes corresponds to that data? Is it the height, the area of its face, its volume or something else again? This makes comparison of the quantities represented by the prisms very unintuitive, and *the author has even acknowledged this* by labelling each prism with its respective value
+- A triangular prism is a 3-dimensional shape, used here to represent 1-dimensional data. So, which of the prism's attributes corresponds to those data? Is it the height, the area of its face, its volume or something else again? This makes comparison of the quantities represented by the prisms very unintuitive, and *the author has even acknowledged this* by labelling each prism with its respective value
 - Overlapping the prisms by different amounts per shape makes the amount of each colour in the figure a (even) poorer guide to the quantities represented
 - To find out which company each prism represents, our eyes have to jump back and forth from the prisms, to the key, and back again.
 
