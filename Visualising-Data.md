@@ -24,6 +24,23 @@ Before we get to the visualisation, here's a personal account of that retreat fr
 The beige line represents the march on Moscow, the black line the retreat, with the width of the lines proportional to the number of remaining men. Winter temperatures are also shown.
 
 
+## Decluttering
+
+Tufte says we should aim to maximise the *data:ink ratio* in our visualisations, which involves purging them of "chartjunk" - extraneous visual information which distracts from meaning. Here's a good example of a chartjunk, courtesy  of [WTF Visualizations](http://viz.wtf/).
+
+![](https://github.com/datascibc/course/blob/master/images/triangle_confusion.png)
+
+There are several problems here, most of which stem from the author's choice of translucent, rainbow-coloured triangular prisms as the best way to represent his/her data:
+
+- A triangular prism is a 3-dimensional shape, used here to represent 1-dimensional data. So, which of the prism's attributes corresponds to that data? Is it the height, the area of its face, its volume or something else again? This makes comparison of the quantities represented by the prisms very unintuitive, and *the author has even acknowledged this* by labelling each prism with its respective value
+- Overlapping the prisms by different amounts per shape makes the amount of each colour in the figure a (even) poorer guide to the quantities represented
+- To find out which company each prism represents, our eyes have to jump back and forth from the prisms, to the key, and back again.
+
+A better choice of design, avoiding all the above problems, would have been e.g. a clustered column chart. Here's a demonstration of how to declutter a column chart (sorry, this one isn't clustered).
+
+![](https://github.com/datascibc/course/blob/master/images/better_plots.gif)
+
+
 ## Scaling Up
 
 As data storage gets ever-less expensive and sensors (ranging from sats probes to web analytics) become ever-more ubiquitous, we need to get good at *making large datasets coherent*. Here's a fantastic example from the [Wall Street Journal](http://graphics.wsj.com/infectious-diseases-and-vaccines/), which does just that.
@@ -72,18 +89,6 @@ Each square shows number of cases per 100,000 people.
 
 --------
 
-> "Induce the viewer to **think about the substance** rather than something else"
-
-![](https://github.com/datascibc/course/blob/master/images/triangle_confusion.png)
-
---------
-
-> "Avoid content-free decoration, including chartjunk"
-
-![](https://github.com/datascibc/course/blob/master/images/better_plots.gif)
-
---------
-
 > "Display an **accessible** complexity of detail"
 
 ![](https://github.com/datascibc/course/blob/master/images/3d_confusion_2.jpg)
@@ -125,6 +130,5 @@ Note that, unlike when using *install.packages*, you don't need to use quotation
 # References
 
 - [CS109 - Exploratory Data Analysis](https://github.com/cs109/2015/blob/master/Lectures/03-EDA.pdf)
-- [WTF Visualizations](http://viz.wtf/)
 - [Battling Infectious Diseases in the 20th Century: The Impact of Vaccines](http://graphics.wsj.com/infectious-diseases-and-vaccines/)
 - [Extreme Presentations - Chart Suggestions](http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf)
