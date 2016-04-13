@@ -102,3 +102,4 @@ or lowestHeartRateWeek1 (capitalise the first letter of words, aka camel case)
 Be more prescriptive in our use of 1 and 0 as bools
 Summary characteristics
 Take care of writing formulas when exporting to CSV
+Don't start your data analysis early - i.e. no totals etc.
