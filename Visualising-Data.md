@@ -9,6 +9,7 @@ We'll highlight some important dos and don'ts using a series of quotes from his 
 As well as Tufte's writing, much of what follows draws heavily on [CS109 - Exploratory Data Analysis](https://github.com/cs109/2015/blob/master/Lectures/03-EDA.pdf).
 
 
+
 ## Storytelling
 
 Tufte encourages us to produce visualisations which *offer a narrative quality, a story to tell about the data*. Our example narrative here is the disastrous French invasion of Russia in 1812. The Grande Armée, initially numbering ~680,000, marched East towards Moscow for 3 months met only with scorched earth left behind by the fleeing Russian forces. Scarce provisions eventually forced the French to retreat through the bitter Russian winter.
@@ -24,6 +25,7 @@ Before we get to the visualisation, here's a personal account of that retreat fr
 ![](https://github.com/datascibc/course/blob/master/images/minard.png)
 
 The beige line represents the march on Moscow, the black line the retreat, with the width of the lines proportional to the number of remaining men. Winter temperatures are also shown.
+
 
 
 ## Decluttering
@@ -43,6 +45,7 @@ A better choice of design, avoiding all the above problems, would have been e.g.
 Here's a demonstration of how to declutter a column chart (sorry, this one isn't clustered).
 
 ![](https://github.com/datascibc/course/blob/master/images/better_plots.gif)
+
 
 
 ## Don't mislead
@@ -67,6 +70,7 @@ As data storage gets ever-less expensive and sensors (ranging from sats probes t
 Each square shows number of cases per 100,000 people. A large part of the impact of this visualisation lies in its careful choice of palette, which brings me on to...
 
 
+
 ## Rational use of Colour
 
 Colour theory is a huge topic, and I won't attempt to cover it here. Here are some useful links instead:
@@ -79,6 +83,7 @@ Colour theory is a huge topic, and I won't attempt to cover it here. Here are so
     - [Sequential colour palates](https://stanford.edu/~mwaskom/software/seaborn/tutorial/color_palettes.html#sequential-color-palettes), for ordinal data where we want to emphasise the relatively high values
     - [Diverging colour palates](https://stanford.edu/~mwaskom/software/seaborn/tutorial/color_palettes.html#diverging-color-palettes), for ordinal data where we want to emphasise both the very high and very low values, and where the midpoint between these is well-defined (like in the measles visualisation above)
 - [Choosing colour palettes in R](http://www.r-bloggers.com/choosing-colour-palettes-part-i-introduction/)
+
 
 
 ## Pie Chart Horror
@@ -96,6 +101,7 @@ There are lots of problems with this next graphic (again, credit to [WTF Visuali
 So, if you must use pie charts at all, then at least stick to [these rules](https://eagereyes.org/techniques/pie-charts), and preferably to a maximum of 2 slices.
 
 
+
 ## Which chart?
 
 Here's a useful guide, courtesy of [Extreme Presentations](http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf).
@@ -103,9 +109,11 @@ Here's a useful guide, courtesy of [Extreme Presentations](http://extremepresent
 ![](https://github.com/datascibc/course/blob/master/images/which_chart.png)
 
 
+
 ## Getting our Hands Dirty
 
 Let's put all this knowledge to work by visualising some of our audit data.
+
 
 ### Tooling Up 
 
@@ -117,4 +125,19 @@ As with any R package, we now need to load it before we can start using it, like
 
     library(ggplot2)
 
-Note that, unlike when using *install.packages*, you don't need to use quotation marks around the package name when using *library*.
+Note that, unlike when using **install.packages()**, you don't need to use quotation marks around the package name when using **library()**.
+
+
+### Using ggplot2
+
+There are two ways to make plots with ggplot2: using the **qplot()** function (which is simpler and quicker), and using the **ggplot()** function (which is more flexible and fully-featured). Let's start by making a simple scatterplot with **qplot()**.
+
+    my.plot <- qplot(var1, var2, data = my.dataframe)
+
+TODO: Insert plot image
+
+Now let's add a title.
+
+    my.plot <- my.plot + ggtitle("My Title")
+
+........
