@@ -141,3 +141,13 @@ Now let's add a title.
     my.plot <- my.plot + ggtitle("My Title")
 
 ........
+
+## Issues
+
+- Objectives at the start
+- everyone can plot a simple scatterplot in excel, but show how easy it is to plot a bubblechart, then a coloured bubblechart, etc. in ggplot2
+    - also show example of horrible 80s clunky excel workflow to make the same charts
+- much less detail in the actual lecture
+    - a couple of 
+- ?remake 3D triangle chart as a clustered column chart
+- use [Color Brewer](http://colorbrewer2.org/) to illustrate colour stuff
