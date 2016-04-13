@@ -6,6 +6,8 @@ We'll highlight some important dos and don'ts using a series of quotes from his 
 
 > "Excellence in statistical graphics consists of **complex ideas communicated with clarity, precision, and efficiency**"
 
+As well as Tufte's writing, much of what follows draws heavily on [CS109 - Exploratory Data Analysis](https://github.com/cs109/2015/blob/master/Lectures/03-EDA.pdf).
+
 
 ## Storytelling
 
@@ -87,7 +89,7 @@ For example, there is no way that we can get a sense of the relative quantities 
 
 ![](https://github.com/datascibc/course/blob/master/images/piechart_horror_2.png)
 
-There are lots of problems with this next visualisation (again, credit to [WTF Visualizations](http://viz.wtf/)) but note particularly that, even with only three 'slices' in each pie chart, it is surprisingly difficult to compare the sizes of the orange slices.
+There are lots of problems with this next graphic (again, credit to [WTF Visualizations](http://viz.wtf/)) but note particularly that, even with only three 'slices' in each pie chart, it is surprisingly difficult to compare the sizes of the orange slices.
 
 ![](https://github.com/datascibc/course/blob/master/images/piechart_horror_3.png)
 
@@ -100,13 +102,12 @@ Here's a useful guide, courtesy of [Extreme Presentations](http://extremepresent
 
 ![](https://github.com/datascibc/course/blob/master/images/which_chart.png)
 
---------
 
-# Our aim
+## Getting our Hands Dirty
 
-TODO: Insert image of finished chart communicating something meaningful about the data
+Let's put all this knowledge to work by visualising some of our audit data.
 
---------
+### Tooling Up 
 
 We can make plots just using 'base' R (i.e. without using any extra libraries), but it's easier to make prettier, more-complex plots using the [ggplot2](http://ggplot2.org/) package. If you haven't installed ggplot2 already, let's do it now:
 
@@ -117,9 +118,3 @@ As with any R package, we now need to load it before we can start using it, like
     library(ggplot2)
 
 Note that, unlike when using *install.packages*, you don't need to use quotation marks around the package name when using *library*.
-
---------
-
-# Other References
-
-- [CS109 - Exploratory Data Analysis](https://github.com/cs109/2015/blob/master/Lectures/03-EDA.pdf)
