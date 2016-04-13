@@ -45,7 +45,7 @@ Here's a demonstration of how to declutter a column chart (sorry, this one isn't
 
 ## Don't mislead
 
-We should try and produce visualisations which *avoid distorting what the data have to say*. Here's a particularly unsubtle of data distortion courtesy of Fox News.
+We should try and produce visualisations which *avoid distorting what the data have to say*. Here's a particularly unsubtle example of data distortion courtesy of Fox News.
 
 ![](https://github.com/datascibc/course/blob/master/images/deceptive_scaling_1.jpg)
 
@@ -79,22 +79,24 @@ Colour theory is a huge topic, and I won't attempt to cover it here. Here are so
 - [Choosing colour palettes in R](http://www.r-bloggers.com/choosing-colour-palettes-part-i-introduction/)
 
 
+## Pie Chart Horror
 
-> "Display an **accessible** complexity of detail"
+Tufte suggest that we avoid pie charts due to their *low data density and failure to order numbers along a visual dimension*, but that hasn't stopped their continued use and abuse in bad Powerpoint presentations throughout the world. 
 
-![](https://github.com/datascibc/course/blob/master/images/3d_confusion_2.jpg)
-
---------
-
-> Pie charts: "low data density and failure to order numbers along a visual dimension"
+For example, there is no way that we can get a sense of the relative quantities represented by most of the slices in this chart (even with the use of a second, nested pie chart! *Don't do this.*)
 
 ![](https://github.com/datascibc/course/blob/master/images/piechart_horror_2.png)
 
---------
+There are lots of problems with this next visualisation (again, credit to [WTF Visualizations](http://viz.wtf/)) but note particularly that, even with only three 'slices' in each pie chart, it is surprisingly difficult to compare the sizes of the orange slices.
 
 ![](https://github.com/datascibc/course/blob/master/images/piechart_horror_3.png)
 
---------
+So, if you must use pie charts at all, then at least stick to [these rules](https://eagereyes.org/techniques/pie-charts), and preferably to a maximum of 2 slices.
+
+
+## Which chart?
+
+Here's a useful guide, courtesy of [Extreme Presentations](http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf).
 
 ![](https://github.com/datascibc/course/blob/master/images/which_chart.png)
 
@@ -118,7 +120,6 @@ Note that, unlike when using *install.packages*, you don't need to use quotation
 
 --------
 
-# References
+# Other References
 
 - [CS109 - Exploratory Data Analysis](https://github.com/cs109/2015/blob/master/Lectures/03-EDA.pdf)
-- [Extreme Presentations - Chart Suggestions](http://extremepresentation.typepad.com/files/choosing-a-good-chart-09.pdf)
