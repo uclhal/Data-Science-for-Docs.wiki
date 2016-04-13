@@ -9,25 +9,28 @@ We'll highlight some important dos and don'ts using a series of quotes from his 
 
 ## Storytelling
 
-Tufte encourages us to produce visualisations which *offer a narrative quality, a story to tell about the data*. Before we get to the visualisation, here's a personal account from the notebooks of Jean-Roch Coignet, a captain in Napoleon's Grande Armée. The setting is the disastrous French invasion of Russia in 1812. The army, initially numbering ~680,000, marched East towards Moscow for 3 months met only with scorched earth left behind by the fleeing Russian forces. Scarce provisions eventually forced the French to retreat through the bitter Russian winter.
+Tufte encourages us to produce visualisations which *offer a narrative quality, a story to tell about the data*. Our example narrative here is the disastrous French invasion of Russia in 1812. The Grande Armée, initially numbering ~680,000, marched East towards Moscow for 3 months met only with scorched earth left behind by the fleeing Russian forces. Scarce provisions eventually forced the French to retreat through the bitter Russian winter.
+
+Before we get to the visualisation, here's a personal account of that retreat from the notebooks of captain Jean-Roch Coignet.
 
 > "In a dispirited condition we reached Smolensk on the 9th of November. The halting places were miserably supplied; the horses died of hunger and cold, and when we came to any cottages, they devoured the thatch. The roads were like glass. The horses fell down, and could not get up. Our worn-out soldiers no longer had strength to their arms. The barrels of their muskets were so cold that they stuck to their hands. It was 28 degrees below zero.
+>
 > We had to march fight on, making faces prevent our noses and ears from freezing. The men became insensible to every human feeling. No one murmured against our misfortunes. The men fell frozen stiff all along the road."
 
-...and here is the same story, told graphically by [Charles Minard](https://www.wikiwand.com/en/Charles_Joseph_Minard).
+...and here is the same story, told graphically and on a larger scale by [Charles Minard](https://www.wikiwand.com/en/Charles_Joseph_Minard).
 
 ![](https://github.com/datascibc/course/blob/master/images/minard.png)
 
-The beige line represents the march on Moscow, the black line the retreat, with the width of the lines proportional to the number of remaining men. Key dates and winter temperatures are also shown.
+The beige line represents the march on Moscow, the black line the retreat, with the width of the lines proportional to the number of remaining men. Winter temperatures are also shown.
 
 
-
+## Scaling Up
 
 As data storage gets ever-less expensive and sensors (ranging from sats probes to web analytics) become ever-more ubiquitous, we need to get good at *making large datasets coherent*. Here's a fantastic example from the [Wall Street Journal](http://graphics.wsj.com/infectious-diseases-and-vaccines/), which does just that.
 
-![Each square shows number of cases per 100,000 people.](https://github.com/datascibc/course/blob/master/images/measles.png)
+![](https://github.com/datascibc/course/blob/master/images/measles.png)
 
-
+Each square shows number of cases per 100,000 people.
 
 
 
