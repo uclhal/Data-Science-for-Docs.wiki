@@ -68,8 +68,10 @@ To get a summary of each column (min, max, averages...etc), type:
 - Show how to export CSV files from Excel in an OS independent way...
 - Screenshots of what each bit looks like, like googlesheets console/authentication
 - Google Forms screenshot/explaining more 
-- 2/3rd of the emphasis should be on CSV bit.
-- Split googlesheet/CSV bits, CSV should be more important
 - Explain what a Path and how to get it (Mac version and a PC version) with screenshot
 - String as factors=False in the function (?using readr as it might also deal with line ending \r\n vs \n in CSV file)
 - Remind people that gs_ls() is a function (also, () = no arguments)
+
+- Getting CSV into R should be 10min presentation, 10 minute workshop. 
+- Google spreadsheets as a 10min presentation, with 20 minute workshop
+- Introduce feedback forms here (meta!)
