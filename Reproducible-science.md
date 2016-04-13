@@ -23,3 +23,13 @@ Show an end result
 ## Improvers
 - R markdown
 - Branches
+
+## Issues
+- General comments (find the example to highlight the issue on our dataset).. e.g. In this lesson, we will get the excel data into R...etc.
+- Emphasis on what Reproducible science practically means (front loading the work to minimise headaches later. e.g. adding one more row of observations means simply re-running the script rather than having to recreate the graphs from scratch...etc)
+- More emphasis on using Github as a fancy version of saving stuff in R-studio.
+- ?What does the names(x[, 1:3]) add to the overall presentation. Matrix subselection can look scary.
+- Make normal workflow look worse as it actually is (e.g. graphs overlaying the text...)
+- Less emphasis on Rmarkdown, more on commenting the script, saving the script to Github.
+
+- In the 40 minutes of practical work, save the script to github. Then we can insert data into the data-sheet and demonstrate that you can just rerun the script to get a different mean.
