@@ -170,7 +170,9 @@ p5
 
 OK, but R has used a default colour scheme which isn't very intuitive here. It would probably be easier to understand the plot if we used a 'traffic light' diverging palette, where increasing satisfaction is indicated by red through to yellow then green.
 
-We can use the [Colour Brewer](http://colorbrewer2.org/) website to pick out a colour scheme that's just to our liking.
+We can use the [Colour Brewer](http://colorbrewer2.org/) website to pick out a colour scheme that's just to our liking. Grab the code for your customised colour palette like so:
+
+![Colour Brewer Example](https://github.com/datascibc/course/blob/master/color-brewer-example.png)
 
 ```{r}
 p6 <- ggplot(df, aes(x=pain_24, y=par, color=satisfaction)) +
