@@ -109,39 +109,6 @@ Here's a useful guide, courtesy of [Extreme Presentations](http://extremepresent
 ![](https://github.com/datascibc/course/blob/master/images/which_chart.png)
 
 
-
-## Getting our Hands Dirty
-
-Let's put all this knowledge to work by visualising some of our audit data.
-
-
-### Tooling Up 
-
-We can make plots just using 'base' R (i.e. without using any extra libraries), but it's easier to make prettier, more-complex plots using the [ggplot2](http://ggplot2.org/) package. If you haven't installed ggplot2 already, let's do it now:
-
-    install.packages("ggplot2")
-
-As with any R package, we now need to load it before we can start using it, like so:
-
-    library(ggplot2)
-
-Note that, unlike when using **install.packages()**, you don't need to use quotation marks around the package name when using **library()**.
-
-
-### Using ggplot2
-
-There are two ways to make plots with ggplot2: using the **qplot()** function (which is simpler and quicker), and using the **ggplot()** function (which is more flexible and fully-featured). Let's start by making a simple scatterplot with **qplot()**.
-
-    my.plot <- qplot(var1, var2, data = my.dataframe)
-
-TODO: Insert plot image
-
-Now let's add a title.
-
-    my.plot <- my.plot + ggtitle("My Title")
-
-........
-
 ## Issues
 
 - Objectives at the start
