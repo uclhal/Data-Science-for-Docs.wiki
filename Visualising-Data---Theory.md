@@ -73,15 +73,18 @@ Each square shows number of cases per 100,000 people. A large part of the impact
 
 ## Rational use of Colour
 
-Colour theory is a huge topic, and I won't attempt to cover it here. Here are some useful links instead:
+You can use the [Colour Brewer](http://colorbrewer2.org/) tool to generate pretty, customisable colour palettes for your data visualisations. You can select from: 
+
+- Qualitative colour palettes, used for distinguishing categorical data
+- Sequential colour palates, for ordinal data where we want to emphasise the relatively high values
+- Diverging colour palates, for ordinal data where we want to emphasise both the very high and very low values, and where the midpoint between these is well-defined (like in the measles visualisation above)
+
+The next 
+Colour theory is a huge topic. Here are some useful links that offer a good starting point.
 
 - [Practical Rules for Using Color in Charts](http://www.perceptualedge.com/articles/visual_business_intelligence/rules_for_using_color.pdf)
 - [Choosing colours for data visualisation](https://www.perceptualedge.com/articles/b-eye/choosing_colors.pdf)
 - [Subtleties of Colour, a blog series](http://earthobservatory.nasa.gov/blogs/elegantfigures/2013/08/05/subtleties-of-color-part-1-of-6/)
-- Some pretty-and-practical examples of
-    - [Qualitative colour palettes](https://stanford.edu/~mwaskom/software/seaborn/tutorial/color_palettes.html#qualitative-color-palettes), for distinguishing categorical data
-    - [Sequential colour palates](https://stanford.edu/~mwaskom/software/seaborn/tutorial/color_palettes.html#sequential-color-palettes), for ordinal data where we want to emphasise the relatively high values
-    - [Diverging colour palates](https://stanford.edu/~mwaskom/software/seaborn/tutorial/color_palettes.html#diverging-color-palettes), for ordinal data where we want to emphasise both the very high and very low values, and where the midpoint between these is well-defined (like in the measles visualisation above)
 - [Choosing colour palettes in R](http://www.r-bloggers.com/choosing-colour-palettes-part-i-introduction/)
 
 
