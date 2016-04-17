@@ -12,7 +12,8 @@
    - [[Reproducible science]]
    - [[Tidying data in R]]
    - [[Stats]]
-   - [[Visualising Data]]
+   - [[Visualising-Data---Theory]]
+   - [[Visualising-Data---Practice]]
  
 
 * * *
