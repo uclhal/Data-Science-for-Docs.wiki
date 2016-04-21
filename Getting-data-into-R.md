@@ -39,6 +39,10 @@ Once a sheet has been exported, it can be imported into R:
 
 
 This will read your file, then a dataframe object will be available to run queries on.
+
+## Workshop
+
+Now is a 20 minute workshop on getting this working...
  
 
 ## Using Google Sheets
