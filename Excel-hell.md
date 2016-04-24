@@ -25,66 +25,29 @@ These are True or False statements. Usually also described as 1 or 0. False is A
 
 ##Designing your Spreadsheet
 Spend some time to develop your spreadsheet before you start collecting data. Here are some simple rules to follow to help get it right:
--Define your unit of analysis (the row). What is the most basic event that we are reviewing? A common mistake is use each row as a specific patient, and keep extending into more columns are you acquire more data. Each row should represent an “episode” in your data, this is not necessarily a patient.
--Define characteristics of that unit (the column)
--Naming columns. When you import data into R, it’s useful to have your naming conventions already sorted. “Blood Pressure” may seem intuitive and easy to read, however it can come unstuck later in the analysis as computers don’t tend to like interpreting spaces. The accepted standards are:
-—- Camel case: BloodPressure, PatientNumber, HospitalNumber
-—- Snake case: blood_pressure, patient_number, hospital_number
+- Define your unit of analysis (the row). What is the most basic event that we are reviewing? A common mistake is use each row as a specific patient, and keep extending into more columns are you acquire more data. Each row should represent an “episode” in your data, this is not necessarily a patient.
+- Define characteristics of that unit (the column)
+- Naming columns. When you import data into R, it’s useful to have your naming conventions already sorted. “Blood Pressure” may seem intuitive and easy to read, however it can come unstuck later in the analysis as computers don’t tend to like interpreting spaces. The accepted standards are:
+- Camel case: BloodPressure, PatientNumber, HospitalNumber
+— Snake case: blood_pressure, patient_number, hospital_number
 If you can avoid spaces/hyphens/funny characters, you will be better served later.
 - Make sure all your column names are completely unique. If you start recording more of the same metric (i.e. blood_pressure_1, blood_pressure_2 etc.) have you considered whether or not this should be an entirely new row?
 - Don’t use formatting to store data. Computers are colour blind, so any formatting you apply serves no function other than to highlight things to you. This is fine if it helps you interpret your data, but if you are storing information by turning certain cells red, you need to rethink your structure.
+- Develop a naming system (i.e. bps, bpd, bam might be easier to search/organise than sysop, diastolicbp, meanbp)
+- In many audits, data tends to be binary. Something is true or not true, a standard it met or not. We would advocate using 1 and 0 to represent True and False respectively.
+- Use data validation. Data validation restricts the options you have when entering data into a cell. Typing "C-Section" and "Caesarian Section" and "c-section" are all considered different values, when we want them to be interpreted as the same event. Data validation keeps data entry consistent and avoids this issue.
+- Keep units in your column titles. Any units used in your cell will automatically convert a numerical value into a string. It also creates a lot of duplication in typing which is unnecessary.
+- Don't start using excel for your data analysis. Keep it purely for gathering your raw data. If you start adding rows for summary counts, averages or basic statistics, it will make it harder to unpick raw data from statistic when importing to R.
+- Can you save it to github as a CSV file and still make sense?
+- Watch your case. Using data validation will help keep everything consistent
+- Don’t merge cells under any circumstances.
+- Be clear about missing values and zeroes
+- Do not enter multiple entries in one cell
 
-a naming system (i.e. bps, bpd, bam might be easier to search/organise than sysop, diastolicbp, meanbp) esp if bp1, bp2, bp3 … which is amenable to tools for automatic translation from wide to long
+##Exporting to CSV
+Comma separated values, or .CSV files are a very basic type of file that stores information in a universally accessible way. .xls files are proprietary to microsoft and can only be opened correctly by a particular version of excel. Being able to convert this file into a .CSV file is a vital part of working with your data in a different application.
 
-row identifiers
 
-In many audits, data tends to be binary. Something is true or not true, a standard it met or not. Try to apply this consistently. It doesn’t necessarily matter what you choose, but stick with it all the way through:
-— y / n
-— Y / N
-— YES / NO
-— yes / no
-— Yes / No
-— TRUE / FALSE
-— 1 / 0
-These are all the same thing. Our advice would be to use 1 and 0, or TRUE and FALSE.
-
-Create data validation.
-
-Keep units in your column titles.
-
-Need some examples of badly done data with specific lessons
-
-ragged wide data not long: before/after BP in a row is OK, but day 1-3 BP for one patient, and day 1-7 BP for the next isn’t
-Simple test
-
-if something seems repetitive then consider a separate table (concept of relational data and keys)
-
--can you save it to github as a CSV file and still make sense?
-
-Things not to do
-
-one table per validation
-data validation in excel
-especially when creating factors
-case sensitivity
-don’t merge cells
-don’t mix letters and numbers (beware adding units to numbers)
-be clear about missing values and zeroes
-blank is missing
-multiple entries in one cell
-dates and times in excel and conversion
-recommendation for separate columns for each component
-need part of the data tidying lecture to include handling dates and times following this recommendation
-Data out from excel
-
-Option 1. google sheet 2. text file (css or tab): highlight issues with commas
-
-Computers are stupid (and colour blind)
-
-do not store information by highlighting the cells, rows, or columns in colours
-ditto for comments
-keep a ‘ready’ sheet for notes to yourself
-you might want to list each variable here with an explanatory note
 row 1 is for column names (do not add extra rows to explain your column headings or categorise them)
 every other row is for a unique entity (a patient, a day, an observation, a ward, a hospital, a bed)
 each column is for a characteristics of that entity e.g.
