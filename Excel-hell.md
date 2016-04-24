@@ -18,16 +18,16 @@ Integers are any whole number. Decimals include any number with a decimal point.
 A string is any sequence of characters. Literally anything you can type can be represented as a string. This is the default data type in excel. This becomes really important when analysing your data. Take the example of recording the dose of analgesia given for postoperative pain relief. If we write “180 mg”, excel will store this value as a string. It has no choice, since the “mg” adds data that cannot possibly be interpreted numerically. When dealing with data that is numerical in nature, it’s best practice to keep all units elsewhere and keep the data as an integer or decimal.
 
 ###Date/Time objects
-This is essentially a special case of the decimal (sometimes referred to as a double). Most dates are simply numbers counted up from a point in time (usually Jan 1st 1970). Time is given as a division of a day. When storing date and time information, it is often easier to separate out the two. I.e store date in a single column and time in another.
+This is essentially a special case of the decimal (sometimes also referred to as a double). Most dates are simply numbers counted up from a point in time (usually Jan 1st 1970). Time is given as a decimal of a single day. When storing date and time information, it is often easier to separate out the two. I.e store date in a single column and time in another.
 
 ###Booleans
-These are True or False statements. Usually also described as 1 or 0. False is ALWAYS 0 or NULL (which means no data is present). Any non 0 value, could be interpreted as True in this context, but the convention is to use 1.
+These are True or False statements. Usually also described as 1 or 0. False is ALWAYS 0 or NULL (which means no data is present). Any non 0 value, could be interpreted as True in this context, but the convention is to use 1. When storing any true or false data, we recommend using 1 and 0 as a convention.
 
 ##Designing your Spreadsheet
 Spend some time to develop your spreadsheet before you start collecting data. Here are some simple rules to follow to help get it right:
-- Define your unit of analysis (the row). What is the most basic event that we are reviewing? A common mistake is use each row as a specific patient, and keep extending into more columns are you acquire more data. Each row should represent an “episode” in your data, this is not necessarily a patient.
--- Define characteristics of that unit (the column)
--- Naming columns. When you import data into R, it’s useful to have your naming conventions already sorted. “Blood Pressure” may seem intuitive and easy to read, however it can come unstuck later in the analysis as computers don’t tend to like interpreting spaces. The accepted standards are:
+*Define your unit of analysis (the row). What is the most basic event that we are reviewing? A common mistake is use each row as a specific patient, and keep extending into more columns are you acquire more data. Each row should represent an “episode” in your data, this is not necessarily a patient.
+*Define characteristics of that unit (the column)
+**Naming columns. When you import data into R, it’s useful to have your naming conventions already sorted. “Blood Pressure” may seem intuitive and easy to read, however it can come unstuck later in the analysis as computers don’t tend to like interpreting spaces. The accepted standards are:
 —- Camel case: BloodPressure, PatientNumber, HospitalNumber
 —- Snake case: blood_pressure, patient_number, hospital_number
 If you can avoid spaces/hyphens/funny characters, you will be better served later.
