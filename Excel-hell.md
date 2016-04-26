@@ -61,6 +61,9 @@ A good test to see if your data will be interpretable by R is whether or not you
 ## Exporting to CSV
 Comma separated values, or .CSV files are a very basic type of file that stores information in a universally accessible way. .xls files are proprietary to microsoft and can only be opened correctly by a particular version of excel. Being able to convert this file into a .CSV file is a vital part of working with your data in a different application.
 
+## Worked Example
+We'll use an example of a poorly designed spreadsheet and unpick some of the more classic data entry mistakes, to transform into a well designed spreadsheet.
+
 ## Issues
 Be more prescriptive in our use of 1 and 0 as bools
 Summary characteristics
