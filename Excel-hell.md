@@ -26,7 +26,7 @@ These are True or False statements. Usually also described as 1 or 0. False is A
 ## Designing your Spreadsheet
 Spend some time to develop your spreadsheet before you start collecting data. Here are some simple rules to follow to help get it right:
 * Define your unit of analysis (the row). What is the most basic event that we are reviewing? A common mistake is use each row as a specific patient, and keep extending into more columns are you acquire more data. Each row should represent an “episode” in your data, this is not necessarily a patient. Common examples of an episode include:
-* * A patient
+  * A patient
 * * A day
 * * An observation
 * * A ward
