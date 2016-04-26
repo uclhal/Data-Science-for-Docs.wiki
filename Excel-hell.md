@@ -27,21 +27,21 @@ These are True or False statements. Usually also described as 1 or 0. False is A
 Spend some time to develop your spreadsheet before you start collecting data. Here are some simple rules to follow to help get it right:
 * Define your unit of analysis (the row). What is the most basic event that we are reviewing? A common mistake is use each row as a specific patient, and keep extending into more columns are you acquire more data. Each row should represent an “episode” in your data, this is not necessarily a patient. Common examples of an episode include:
   * A patient
-* * A day
-* * An observation
-* * A ward
-* * A hospital
-* * A bed
-* * A procedure/operation
+  * A day
+  * An observation
+  * A ward
+  * A hospital
+  * A bed
+  * A procedure/operation
 * Define characteristics of that unit (the column). This is the specific data that you are collecting on each episode. For example, if your basic episode is a procedure your column heading might be:
-* * Patient first name
-* * Patient last name
-* * Patient DOB
-* * Proceedure Type
-* * Pain Score
+  * Patient first name
+  * Patient last name
+  * Patient DOB
+  * Proceedure Type
+  * Pain Score
 * Name your columns whilst avoiding any white space. “Blood Pressure” may seem intuitive and easy to read, however it can come unstuck later in the analysis as computers don’t tend to like interpreting spaces. The accepted standards are:
-* * Camel case: BloodPressure, PatientNumber, HospitalNumber
-* * Snake case: blood_pressure, patient_number, hospital_number
+  * Camel case: BloodPressure, PatientNumber, HospitalNumber
+  * Snake case: blood_pressure, patient_number, hospital_number
 * Keep each of your column names unique. If you start recording more of the same metric (eg blood_pressure_1, blood_pressure_2 etc.) have you considered whether or not this should be an entirely new row?
 * Reserve your top row for column names. Use the top row, and only the top row for column naming. Don't create a naming heir achy using multiple rows.
 * Don’t use formatting to store data. Computers are colour blind, so any formatting you apply serves no function other than to highlight things to you. This is fine if it helps you interpret your data, but if you are storing information by turning certain cells red, you need to rethink your structure.
