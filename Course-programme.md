@@ -5,7 +5,7 @@ Too much for a single day, so it might be an idea to think about how to structur
 - How to store data in CSV file.
 - Introduction to the shell. How to open it; how to navigate file structure.
 - How to import CSV with R or Python and create simple descriptive plots
-- Jupyter Notebook or similar for reproducibility
+- Jupyter Notebook or similar for reproducibility (suggest R markdown since this will integrate with RStudio)
 - Github. What is it? How to download a repo. How to edit a file using the web tools.
 - What to do when you get stuck (StackExchange!)
 
@@ -17,6 +17,7 @@ For follow up sessions:
 ## Programme outline
 - Software installation (limit reliance on web as much as possible)
 - Why important intro / show them some outcomes (e.g. plot.ly)
+    - Perhaps in a format similar to the youtube link I posted on push.com?
 - Start with the raw data
     - principles of data entry (in Excel)
 - Tidy it
