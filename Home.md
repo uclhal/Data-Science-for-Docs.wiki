@@ -23,6 +23,7 @@ Please contribute to this document [here](course-practicalities)
 
 You'll need to review
 
+- [[Teaching principles]]
 - [[Pre-course preparation]]
 - [[Course Programme]]
 - [[Useful resources and links]]
