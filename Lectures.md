@@ -23,6 +23,7 @@ Lecture preparation schedule
             - sticky notes
             - join collaborative google sheet for feedback
     * R for newbies - (v1) Steve (v2) 
+
 * May 26
     * Excel Hell - (v1) Ed (v2) 
         - [ ] live coding / practical session tidying a dirty sheet
@@ -36,6 +37,7 @@ Lecture preparation schedule
             + nrows()
             + ncols()
             + names()
+
 * June 2
     * Reproducible science - (v1) Danny (v2) Finn 
         - [ ] back story - requirements for publications
@@ -44,6 +46,7 @@ Lecture preparation schedule
     * Tidying data in R - (v1) Ahmed (v2) Steve
         - [ ] dplyr
         - [ ] tidyr
+        
 * June 9
     * Data viz - (v1) Finn (v2) Danny
         ?do dataviz before stats because we want to emphasise the importance of looking at your data; therefore just focus on histograms/bar and scatter plots
