@@ -28,3 +28,6 @@ You'll need to review
 - [[Pre-course preparation]]
 - [[Course Programme]]
 - [[Useful resources and links]]
+
+
+- [[Learning points from Guinea-pig course]]
